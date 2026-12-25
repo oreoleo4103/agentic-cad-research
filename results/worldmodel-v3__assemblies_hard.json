@@ -1,0 +1,59 @@
+{
+  "approach": "worldmodel-v3",
+  "benchmark": "assemblies_hard",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 8,
+  "total_cost_usd": 0.0,
+  "summary": {
+    "n": 8,
+    "passed": 0,
+    "pass_rate": 0.0,
+    "exec_ok": 0,
+    "total_cost_usd": 0.0,
+    "total_secs": 0.0,
+    "cost_per_task_usd": 0.0
+  },
+  "rows": [
+    {
+      "task_id": "hinge_sweep",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "slider_sweep",
+      "ok": false,
+      "error": "approach failed: HTTP 503: b'{\"object\":\"error\",\"message\":\"Service unavailable.\",\"type\":\"internal_server_error\",\"param\":null,\"code\":\"3800\",\"raw_status_code\":503}'"
+    },
+    {
+      "task_id": "door",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "double_link",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "vise",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "pawl",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "crank_rod",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    }
+  ]
+}

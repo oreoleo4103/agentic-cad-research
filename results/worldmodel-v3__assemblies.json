@@ -1,0 +1,49 @@
+{
+  "approach": "worldmodel-v3",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.0,
+  "summary": {
+    "n": 6,
+    "passed": 0,
+    "pass_rate": 0.0,
+    "exec_ok": 0,
+    "total_cost_usd": 0.0,
+    "total_secs": 0.0,
+    "cost_per_task_usd": 0.0
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": false,
+      "error": "approach failed: HTTP 503: b'{\"object\":\"error\",\"message\":\"Service unavailable.\",\"type\":\"internal_server_error\",\"param\":null,\"code\":\"3800\",\"raw_status_code\":503}'"
+    },
+    {
+      "task_id": "slider",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "error": "approach failed: cannot access local variable 'real' where it is not associated with a value"
+    },
+    {
+      "task_id": "clevis",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": false,
+      "error": "approach failed: planner produced no compilable artifact"
+    }
+  ]
+}

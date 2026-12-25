@@ -110,8 +110,13 @@ mechanism check, closer to AssemCAD's APR than rest-only.
 | **repair-compile-v3** | 18/20 | 5/6 | **8/8** | $0.83 |
 | **relationships-first-v2** | 18/20 | 6/6 | **8/8** | $1.10 |
 | connector-consensus-v3 | 18/20 | 5/6 | **8/8** | $2.16 |
-| worldmodel-v3 | 18/20 | (rerun) | (rerun) | $0.38+ |
+| worldmodel-v3 | 18/20 | 0/6 (dropped) | 0/8 (dropped) | $0.38 |
 | opgraph-compile-v2 | 17/20 | 6/6 | 2/8* | $1.26 |
+
+**Dropped:** worldmodel-v3 (predict-then-self-check) — no gain over repair-compile-v3
+on parts (18/20) and its artifact schema is fragile on assemblies (planner emitted
+non-compilable JSON for all 14 assembly tasks; several API 503s under parallel load).
+One-line reason: self-consistency on predicted metrics doesn't beat repair-on-exec-error.
 
 \* opgraph-compile-v2's `mates` emission mislabels child joints on the hard bench —
 sweep pairs point at rigid joints; relationships-first-v2 (connectors mapped to
