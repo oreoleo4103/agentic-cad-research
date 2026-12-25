@@ -1,0 +1,399 @@
+{
+  "approach": "worldmodel-v3",
+  "benchmark": "single_parts",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 20,
+  "total_cost_usd": 0.378302,
+  "summary": {
+    "n": 20,
+    "passed": 18,
+    "pass_rate": 0.9,
+    "exec_ok": 20,
+    "total_cost_usd": 0.3783,
+    "total_secs": 557.1,
+    "cost_per_task_usd": 0.0189
+  },
+  "rows": [
+    {
+      "task_id": "box_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.001962,
+      "secs": 3.79,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28800.0
+      }
+    },
+    {
+      "task_id": "l_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.013688,
+      "secs": 18.17,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6128.761
+      }
+    },
+    {
+      "task_id": "spacer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.006692,
+      "secs": 9.92,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12566.371
+      }
+    },
+    {
+      "task_id": "flanged_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.01242,
+      "secs": 18.86,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16022.123
+      }
+    },
+    {
+      "task_id": "pocket_box",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.005694,
+      "secs": 8.73,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38400.0
+      }
+    },
+    {
+      "task_id": "u_channel",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.005812,
+      "secs": 9.0,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26400.0
+      }
+    },
+    {
+      "task_id": "t_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.056204,
+      "secs": 84.28,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          56.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7148.708
+      }
+    },
+    {
+      "task_id": "angle_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.019066,
+      "secs": 24.47,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3944.761
+      }
+    },
+    {
+      "task_id": "knob",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.0634,
+      "secs": 95.93,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12806.952
+      }
+    },
+    {
+      "task_id": "pulley",
+      "ok": false,
+      "detail": "volume: got 24529.6 mm^3, want 27344.4 (+-3%)",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.02176,
+      "secs": 34.78,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24529.555
+      }
+    },
+    {
+      "task_id": "bearing_block",
+      "ok": false,
+      "detail": "volume: got 58586.3 mm^3, want 49538.5 (+-3%)",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.060136,
+      "secs": 85.07,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 58586.283
+      }
+    },
+    {
+      "task_id": "gusset",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.008752,
+      "secs": 14.3,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5830.354
+      }
+    },
+    {
+      "task_id": "tslot_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.01004,
+      "secs": 15.52,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28560.0
+      }
+    },
+    {
+      "task_id": "hex_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.022708,
+      "secs": 31.84,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          17.32050807568877,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3472.999
+      }
+    },
+    {
+      "task_id": "enclosure_lid",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.005488,
+      "secs": 8.54,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          50.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13920.0
+      }
+    },
+    {
+      "task_id": "boss_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.010004,
+      "secs": 15.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9643.806
+      }
+    },
+    {
+      "task_id": "wedge",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.006042,
+      "secs": 9.14,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24000.0
+      }
+    },
+    {
+      "task_id": "cone_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.018954,
+      "secs": 24.89,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 15190.909
+      }
+    },
+    {
+      "task_id": "cross_clamp",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.013934,
+      "secs": 21.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12005.097
+      }
+    },
+    {
+      "task_id": "ribbed_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler+selfcheck",
+      "cost_usd": 0.015546,
+      "secs": 23.12,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          9.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14400.0
+      }
+    }
+  ]
+}

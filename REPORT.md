@@ -99,10 +99,36 @@ parts → exec crash; the compiler eliminates this class entirely.
 4. Keep the **verifier-in-the-loop** (execute + bbox/volume/interference sweep) as
    the reviewer's ground truth instead of render-only review.
 
-## Next experiments (not yet run)
-- Harder/larger assembly benchmark (10+ tasks, 3+ parts, motion sweep over joint travel,
-  not just rest interference) to make the SOTA comparison honest.
-- Fix the `pulley` spec ambiguity; add fillet/chamfer/sweep tasks (Text2CAD-Bench L3
-  territory) where public SOTA actually collapses (IR 4-35%).
-- next-state/world-model approach (predict the report from the plan, reject
-  self-inconsistent plans before executing).
+## Wave 3 (assemblies_hard: 8 mechanisms incl. 3-part, verified with MOTION SWEEP)
+
+The harness now re-poses each movable joint over its full range (`mates` contract,
+`moved()` about the joint axis) and fails if sweep interference > 5 mm³ — a real
+mechanism check, closer to AssemCAD's APR than rest-only.
+
+| approach | single_parts | assemblies | assemblies_hard | cost (3 benches) |
+|---|---|---|---|---|
+| **repair-compile-v3** | 18/20 | 5/6 | **8/8** | $0.83 |
+| **relationships-first-v2** | 18/20 | 6/6 | **8/8** | $1.10 |
+| connector-consensus-v3 | 18/20 | 5/6 | **8/8** | $2.16 |
+| worldmodel-v3 | 18/20 | (rerun) | (rerun) | $0.38+ |
+| opgraph-compile-v2 | 17/20 | 6/6 | 2/8* | $1.26 |
+
+\* opgraph-compile-v2's `mates` emission mislabels child joints on the hard bench —
+sweep pairs point at rigid joints; relationships-first-v2 (connectors mapped to
+clean labels) doesn't have the bug. Lesson: the connector artifact must drive the
+mates list, not the raw joint list.
+
+**Wave-3 verdict:** compiled connector+op-graph approaches saturate the hard assembly
+benchmark (8/8 with clean sweeps). repair-compile-v3 adds artifact-level repair on
+exec failure (assemblies_hard 8/8, assemblies 5/6). Single parts plateau at 18-19/20
+across ALL structured approaches (pulley fixed in spec but still the common miss;
+bearing_block/hex_standoff for compiler approaches = op-graph vocabulary limits:
+no revolve/hex-prism op, no fillet).
+
+## Next experiments (queued)
+- Extend op vocabulary (revolve, regular-polygon prism, fillet/chamfer) to close the
+  bearing_block/hex_standoff/pulley gap on single_parts.
+- L3 feature tasks (fillets, chamfers, sweeps — Text2CAD-Bench territory where public
+  SOTA collapses to IR 4-35%).
+- world-model self-consistency on assemblies (worldmodel-v3 rerun after a
+  robustness fix: uncompilable artifact -> raise -> fallback).

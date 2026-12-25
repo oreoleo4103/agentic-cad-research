@@ -1,0 +1,123 @@
+{
+  "approach": "connector-consensus-v3",
+  "benchmark": "assemblies_hard",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 8,
+  "total_cost_usd": 0.739464,
+  "summary": {
+    "n": 8,
+    "passed": 8,
+    "pass_rate": 1.0,
+    "exec_ok": 8,
+    "total_cost_usd": 0.7395,
+    "total_secs": 1090.1,
+    "cost_per_task_usd": 0.0924
+  },
+  "rows": [
+    {
+      "task_id": "hinge_sweep",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.062688,
+      "secs": 102.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "slider_sweep",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.129324,
+      "secs": 201.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "door",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.057864,
+      "secs": 94.14,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "double_link",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.13644,
+      "secs": 196.23,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "vise",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.074076,
+      "secs": 111.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "pawl",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.06822,
+      "secs": 97.64,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "crank_rod",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.091344,
+      "secs": 124.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.119508,
+      "secs": 161.9,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    }
+  ]
+}

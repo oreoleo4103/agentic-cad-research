@@ -75,6 +75,7 @@ def run_task(task: dict, llm) -> tuple[str, float, str]:
     part_names = ", ".join(p["name"] for p in task["parts"]) if is_asm else ""
     c0 = llm.last_cost
     user = PROMPT.format(prompt=task["prompt"])
+    code = None
     for attempt in range(2):
         text, _ = llm.chat(PLANNER_MODEL, [
             {"role": "system", "content": SYSTEM},
@@ -85,6 +86,8 @@ def run_task(task: dict, llm) -> tuple[str, float, str]:
         try:
             obj = _extract_json(text)
             graph = obj["artifact"] if "artifact" in obj else obj
+            if "parts" not in graph and "part" not in graph:
+                continue
             pred = obj.get("predicted", {})
             real = _graph_bbox(graph)
             pb = pred.get("bbox")
@@ -94,8 +97,10 @@ def run_task(task: dict, llm) -> tuple[str, float, str]:
             bad_i = float(pred.get("rest_interference_mm3") or 0) > 0.5
             if attempt == 0 and (mismatch or bad_i):
                 continue
-            return compile_graph(graph), llm.last_cost - c0, f"{PLANNER_MODEL}+compiler+selfcheck"
+            code = compile_graph(graph)
+            return code, llm.last_cost - c0, f"{PLANNER_MODEL}+compiler+selfcheck"
         except Exception:
             continue
-    # last resort: whatever compiled, else raise
-    return compile_graph(_extract_json(text)), llm.last_cost - c0, f"{PLANNER_MODEL}+compiler"
+    if code is not None:
+        return code, llm.last_cost - c0, f"{PLANNER_MODEL}+compiler"
+    raise RuntimeError("planner produced no compilable artifact")

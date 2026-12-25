@@ -129,7 +129,7 @@ TASKS = [
   },
   {
     "id": "pulley",
-    "prompt": "A pulley: cylinder diameter 60 mm, width 12 mm, central through-bore diameter 20 mm, and a circumferential rectangular groove centered on the width: 8 mm wide, 4 mm deep (groove floor radius 26 mm).",
+    "prompt": "A pulley: cylinder diameter 60 mm, width 12 mm, central through-bore diameter 20 mm, and a circumferential rectangular groove centered on the width: an annular cut of cross-section 4 mm along Z (z 4..8) x 4 mm radial depth (groove floor radius 26 mm); the rim walls at z<4 and z>8 stay full radius 30.",
     "dims": {
       "bbox": [
         60.0,

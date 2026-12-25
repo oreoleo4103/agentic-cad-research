@@ -1,0 +1,97 @@
+{
+  "approach": "repair-compile-v3",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.200328,
+  "summary": {
+    "n": 6,
+    "passed": 5,
+    "pass_rate": 0.833,
+    "exec_ok": 6,
+    "total_cost_usd": 0.2003,
+    "total_secs": 315.3,
+    "cost_per_task_usd": 0.0334
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01073,
+      "secs": 16.33,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "slider",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.039316,
+      "secs": 59.93,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "detail": "lid: solids 1 != 2",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.087488,
+      "secs": 147.18,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "clevis",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.0321,
+      "secs": 46.76,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.010846,
+      "secs": 15.69,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.019848,
+      "secs": 29.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    }
+  ]
+}

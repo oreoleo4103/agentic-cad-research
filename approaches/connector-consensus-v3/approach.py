@@ -47,7 +47,7 @@ def _signature(report: dict) -> tuple:
         dims = tuple(round(d, 1) for b in report["bodies"].values() for d in b["dims"])
         sw = report.get("sweep_max_interference_mm3") or {}
         swv = max((v for v in sw.values() if isinstance(v, (int, float))), default=0.0)
-        return ("asm", round(report["max_interference_mm3"], 1), round(sw, 1), jts, dims)
+        return ("asm", round(report["max_interference_mm3"], 1), round(swv, 1), jts, dims)
     return ("part", tuple(round(d, 1) for d in report.get("dims", [])),
             round(report.get("volume_mm3", 0) / 100) * 100, report.get("solids"))
 
@@ -70,6 +70,8 @@ def run_task(task: dict, llm) -> tuple[str, float, str]:
         ], temperature=0.5)
         try:
             graph = _extract_json(text)
+            if "parts" not in graph and "part" not in graph:
+                continue
             candidates.append(compile_graph(graph))
         except Exception:
             continue
