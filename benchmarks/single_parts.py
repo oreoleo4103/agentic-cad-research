@@ -73,7 +73,7 @@ TASKS = [
       ]
     },
     "solids": 1,
-    "volume_mm3": 48000.0
+    "volume_mm3": 38400.0
   },
   {
     "id": "u_channel",
@@ -151,7 +151,7 @@ TASKS = [
       ]
     },
     "solids": 1,
-    "volume_mm3": 58586.283
+    "volume_mm3": 49538.496
   },
   {
     "id": "gusset",
@@ -203,7 +203,7 @@ TASKS = [
       ]
     },
     "solids": 1,
-    "volume_mm3": 28000.0
+    "volume_mm3": 13920.0
   },
   {
     "id": "boss_plate",

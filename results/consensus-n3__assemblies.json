@@ -1,0 +1,49 @@
+{
+  "approach": "consensus-n3",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "zai-glm-5-3-flash",
+  "n_tasks": 6,
+  "total_cost_usd": 0.0,
+  "summary": {
+    "n": 6,
+    "passed": 0,
+    "pass_rate": 0.0,
+    "exec_ok": 0,
+    "total_cost_usd": 0.0,
+    "total_secs": 0.0,
+    "cost_per_task_usd": 0.0
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "slider",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "clevis",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    }
+  ]
+}

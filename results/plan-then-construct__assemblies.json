@@ -1,0 +1,81 @@
+{
+  "approach": "plan-then-construct",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.236042,
+  "summary": {
+    "n": 6,
+    "passed": 1,
+    "pass_rate": 0.167,
+    "exec_ok": 1,
+    "total_cost_usd": 0.236,
+    "total_secs": 642.8,
+    "cost_per_task_usd": 0.0393
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "slider",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/tmp/cadbench_vnp2tv38/gen.py\", line 28, in <module>\n    _slide = LinearJoint(\n             ^^^^^^^^^^^^\nTypeError: LinearJoint.__init__() got an unexpected ",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.056877,
+      "secs": 144.89,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/tmp/cadbench_vnp2tv38/gen.py\", line 28, in <module>\n    _slide = LinearJoint(\n             ^^^^^^^^^^^^\nTypeError: LinearJoint.__init__() got an unexpected keyword argument 'range'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly",
+      "report": {}
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.033718,
+      "secs": 148.98,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "clevis",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.047928,
+      "secs": 170.83,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.047156,
+      "secs": 98.87,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.050363,
+      "secs": 79.24,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    }
+  ]
+}

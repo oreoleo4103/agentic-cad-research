@@ -1,0 +1,97 @@
+{
+  "approach": "opgraph-compile",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.200148,
+  "summary": {
+    "n": 6,
+    "passed": 4,
+    "pass_rate": 0.667,
+    "exec_ok": 6,
+    "total_cost_usd": 0.2001,
+    "total_secs": 317.6,
+    "cost_per_task_usd": 0.0334
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.030712,
+      "secs": 49.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "slider",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.018858,
+      "secs": 26.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "detail": "missing joint RigidJoint on base (have [('lid', 'RigidJoint')])",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.054328,
+      "secs": 86.64,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "clevis",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.031442,
+      "secs": 52.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": false,
+      "detail": "missing joint RigidJoint on bottle (have [('cap', 'RigidJoint')])",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.021324,
+      "secs": 36.24,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.043484,
+      "secs": 66.06,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    }
+  ]
+}

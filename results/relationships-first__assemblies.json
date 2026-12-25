@@ -1,0 +1,63 @@
+{
+  "approach": "relationships-first",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.060867,
+  "summary": {
+    "n": 6,
+    "passed": 1,
+    "pass_rate": 0.167,
+    "exec_ok": 1,
+    "total_cost_usd": 0.0609,
+    "total_secs": 355.0,
+    "cost_per_task_usd": 0.0101
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "slider",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.032621,
+      "secs": 160.77,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": true,
+      "detail": "ok (rest interference 0.000 mm^3)",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.028246,
+      "secs": 194.21,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "clevis",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    }
+  ]
+}

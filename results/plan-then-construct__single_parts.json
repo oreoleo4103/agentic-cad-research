@@ -1,0 +1,383 @@
+{
+  "approach": "plan-then-construct",
+  "benchmark": "single_parts",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 20,
+  "total_cost_usd": 0.319911,
+  "summary": {
+    "n": 20,
+    "passed": 17,
+    "pass_rate": 0.85,
+    "exec_ok": 18,
+    "total_cost_usd": 0.3199,
+    "total_secs": 532.0,
+    "cost_per_task_usd": 0.016
+  },
+  "rows": [
+    {
+      "task_id": "box_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.007469,
+      "secs": 15.81,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28800.0
+      }
+    },
+    {
+      "task_id": "l_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.021241,
+      "secs": 30.97,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6128.761
+      }
+    },
+    {
+      "task_id": "spacer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.010046,
+      "secs": 16.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12566.371
+      }
+    },
+    {
+      "task_id": "flanged_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.011162,
+      "secs": 18.08,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16022.123
+      }
+    },
+    {
+      "task_id": "pocket_box",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.008488,
+      "secs": 13.53,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38400.0
+      }
+    },
+    {
+      "task_id": "u_channel",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.016718,
+      "secs": 31.93,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 286, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "t_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.046649,
+      "secs": 61.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          56.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7148.708
+      }
+    },
+    {
+      "task_id": "angle_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.025826,
+      "secs": 39.92,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3944.761
+      }
+    },
+    {
+      "task_id": "knob",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.012995,
+      "secs": 20.71,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12806.952
+      }
+    },
+    {
+      "task_id": "pulley",
+      "ok": false,
+      "detail": "volume: got 24529.6 mm^3, want 27344.4 (+-3%)",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.016088,
+      "secs": 25.37,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24529.555
+      }
+    },
+    {
+      "task_id": "bearing_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.026823,
+      "secs": 36.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          25.000000000000007
+        ],
+        "solids": 1,
+        "volume_mm3": 49538.496
+      }
+    },
+    {
+      "task_id": "gusset",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.015164,
+      "secs": 17.86,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5830.354
+      }
+    },
+    {
+      "task_id": "tslot_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.006748,
+      "secs": 13.32,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28560.0
+      }
+    },
+    {
+      "task_id": "hex_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.015851,
+      "secs": 77.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          17.32050807568877,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3472.999
+      }
+    },
+    {
+      "task_id": "enclosure_lid",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.015187,
+      "secs": 20.03,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          50.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13920.0
+      }
+    },
+    {
+      "task_id": "boss_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.012892,
+      "secs": 16.33,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9643.806
+      }
+    },
+    {
+      "task_id": "wedge",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.007116,
+      "secs": 12.16,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24000.0
+      }
+    },
+    {
+      "task_id": "cone_nozzle",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.019242,
+      "secs": 28.08,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 286, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "cross_clamp",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.010846,
+      "secs": 17.92,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12005.097
+      }
+    },
+    {
+      "task_id": "ribbed_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash",
+      "cost_usd": 0.013359,
+      "secs": 17.83,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          9.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14400.0
+      }
+    }
+  ]
+}
