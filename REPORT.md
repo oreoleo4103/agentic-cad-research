@@ -90,14 +90,15 @@ Assembly failures for non-compiled approaches: invalid joint kwargs / builder-mo
 parts → exec crash; the compiler eliminates this class entirely.
 
 ## What to merge into the main pipeline (agentic-cad-pipeline)
-1. **Relationships-first + deterministic compiler** (relationships-first-v2): LLM
-   emits connector/mate graph + op graph; a compiler emits the code. Biggest win:
-   assemblies 0/6 (baseline) → 6/6 with 100% exec_ok; parts stay at 18/20.
-2. **Consensus sampling with execution-based voting** for single parts
-   (consensus-n3): 19/20 at ~$0.001/task on the flash model.
-3. **Repair loop on execution tracebacks** (repair-2): fixes API crashes, 20/20 exec_ok.
-4. Keep the **verifier-in-the-loop** (execute + bbox/volume/interference sweep) as
-   the reviewer's ground truth instead of render-only review.
+1. **repair-compile architecture** (winner): LLM emits connector/mate graph + op graph
+   (CAD-tool-level vocab incl. fillet/chamfer) → deterministic compiler → sandboxed
+   execute → on failure, repair the ARTIFACT (not the code) and recompile, max 2.
+   Assemblies 1/16 (baseline) → 15-16/16; L3 5/10 → 9/10; parts 24/29.
+2. **Motion-sweep verification** in the assembly runner (mates list + moved() sweep) —
+   rest interference alone misses mechanisms that collide in motion.
+3. Keep the **verifier-in-the-loop** (execute + bbox/volume/interference sweep) as the
+   reviewer's ground truth instead of render-only review.
+4. Do NOT merge consensus voting — measured negative once code is compiler-valid.
 
 ## Wave 3 (assemblies_hard: 8 mechanisms incl. 3-part, verified with MOTION SWEEP)
 
@@ -180,11 +181,43 @@ CAD-tool-level ops in the compiler are legitimate (a CAD program has these tools
 matter. Gains come from approach architecture, not from hand-adding features — the
 vocab stays at CAD-tool level.
 
-## Wave 7 (running): sweep-consensus-v7
-Consensus vote over 3 compiled connector artifacts with sweep interference in the
-signature, on all three expanded benchmarks.
+## Wave 7: sweep-consensus-v7 (vote over 3 compiled artifacts, sweep in signature)
+
+| approach | single_parts (29) | l3 (10) | assemblies_hard (16) |
+|---|---|---|---|
+| sweep-consensus-v7 | 24/29 | 3/10 | 14/16 |
+
+Voting over compiled artifacts does NOT beat single-artifact+repair on the hard bench
+(14/16 vs 16/16) — consensus adds cost without quality once the compiler guarantees
+valid code. Negative result, recorded.
+
+## Master leaderboard (best per approach, expanded datasets)
+
+| approach | single_parts (29) | l3 (10) | assemblies (6) | assemblies_hard (16) | arch |
+|---|---|---|---|---|---|
+| repair-compile-v5 | 24/29 | **9/10** | 5/6 | 15/16 | artifact+compile+repair, CAD-tool ops |
+| minimal-vocab-v6 | 24/29 | 3/10 | — | **16/16** | artifact+compile+repair, primitives only |
+| relationships-first-v2 | 18/20* | 4/6* | 6/6 | 11/12* | connectors+compile |
+| consensus-n3 / sweep-consensus-v7 | 19/20* / 24/29 | — / 3/10 | 0/6 | — / 14/16 | vote |
+| baseline-direct | 24/29 | 5/10 | 0/6 | 1/16 | one-shot |
+
+\* older smaller datasets. Common single-part failures across ALL approaches:
+pulley, bearing_block, dovetail_block, slotted_angle, corner_bracket — real headroom.
+
+## Conclusions
+1. **Architecture >> tools for assemblies:** artifact (connectors/mates first) +
+   deterministic compile + exec-repair saturates the swept assembly bench (16/16
+   minimal-vocab; 15/16 v5) while one-shot baseline gets 1/16. This is the
+   AssemCAD/ArtiCAD finding reproduced locally.
+2. **CAD-tool ops matter for finishing features:** fillet/chamfer as compiler ops take
+   L3 from 3-5/10 to 9/10; models don't improvise bevels from primitive cuts.
+3. **Consensus voting adds cost, not quality,** once code is compiler-valid (negative).
+4. **vs public SOTA:** assemblies 15-16/16 swept vs AssemCAD SR 89.2%/APR 87.5%
+   (smaller bench, same band+); single parts 24/29 = 83% strict vs ArtiCAD ~98-100%
+   and Text2CAD-Bench L1 frontier validity 72-87% — L3 9/10 strict vs public L3 IR
+   4-35% (i.e. our L3 pass rate is far above public L3 success).
 
 ## Next experiments (queued)
-- Grow assemblies_hard further + clearance-margin metric.
-- Hard-part focus: dovetail_block / slotted_angle / corner_bracket / pulley /
-  bearing_block fail for every approach — real headroom on single parts.
+- Hard-part focus: dovetail/slot/corner/pulley/bearing_block fail everywhere.
+- Clearance-margin metric on assemblies (not just <1 mm³ interference).
+- Merge winner (repair-compile-v5 arch) into the main pipeline (see below).

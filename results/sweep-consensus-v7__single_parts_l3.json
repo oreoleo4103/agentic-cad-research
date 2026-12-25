@@ -1,0 +1,124 @@
+{
+  "approach": "sweep-consensus-v7",
+  "benchmark": "single_parts_l3",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 10,
+  "total_cost_usd": 0.728748,
+  "summary": {
+    "n": 10,
+    "passed": 3,
+    "pass_rate": 0.3,
+    "exec_ok": 4,
+    "total_cost_usd": 0.7287,
+    "cost_per_task_usd": 0.0729
+  },
+  "rows": [
+    {
+      "task_id": "fillet_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.255156,
+      "secs": 290.19,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19138.195
+      }
+    },
+    {
+      "task_id": "chamfer_plate",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "fillet_boss",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "chamfer_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.158616,
+      "secs": 214.09,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 16087.703
+      }
+    },
+    {
+      "task_id": "fillet_pocket",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "fillet_cyl",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.122508,
+      "secs": 194.2,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          36.0,
+          36.0,
+          14.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14097.352
+      }
+    },
+    {
+      "task_id": "chamfer_all_top",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "fillet_channel",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "chamfer_cone_base",
+      "ok": false,
+      "detail": "bbox axis 0: got 36.000, want 34.486",
+      "model": "mistral-large-4+compiler x3",
+      "cost_usd": 0.192468,
+      "secs": 318.02,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          36.0,
+          36.0,
+          22.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 11244.807
+      }
+    },
+    {
+      "task_id": "chamfer_standoff",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    }
+  ]
+}
