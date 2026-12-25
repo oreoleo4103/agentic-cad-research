@@ -1,0 +1,116 @@
+{
+  "approach": "baseline-direct",
+  "benchmark": "single_parts_l3",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.228388,
+  "summary": {
+    "n": 6,
+    "passed": 4,
+    "pass_rate": 0.667,
+    "exec_ok": 4,
+    "total_cost_usd": 0.2284,
+    "cost_per_task_usd": 0.0381
+  },
+  "rows": [
+    {
+      "task_id": "fillet_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.00587,
+      "secs": 10.81,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19138.195
+      }
+    },
+    {
+      "task_id": "chamfer_plate",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.022238,
+      "secs": 31.64,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 286, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "fillet_boss",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.022792,
+      "secs": 38.65,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 286, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "chamfer_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.089326,
+      "secs": 141.06,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 16287.109
+      }
+    },
+    {
+      "task_id": "fillet_pocket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.032452,
+      "secs": 52.36,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38499.941
+      }
+    },
+    {
+      "task_id": "chamfer_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.05571,
+      "secs": 86.53,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.000000000000004,
+          17.320508075688778,
+          15.000000000000002
+        ],
+        "solids": 1,
+        "volume_mm3": 3868.269
+      }
+    }
+  ]
+}

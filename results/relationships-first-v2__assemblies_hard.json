@@ -1,0 +1,175 @@
+{
+  "approach": "relationships-first-v2",
+  "benchmark": "assemblies_hard",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 12,
+  "total_cost_usd": 0.376028,
+  "summary": {
+    "n": 12,
+    "passed": 11,
+    "pass_rate": 0.917,
+    "exec_ok": 12,
+    "total_cost_usd": 0.376,
+    "total_secs": 595.1,
+    "cost_per_task_usd": 0.0313
+  },
+  "rows": [
+    {
+      "task_id": "hinge_sweep",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.022318,
+      "secs": 37.25,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "slider_sweep",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.025404,
+      "secs": 39.07,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "door",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.031512,
+      "secs": 70.82,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "double_link",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.033358,
+      "secs": 47.12,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "vise",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.018966,
+      "secs": 25.3,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "pawl",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.042584,
+      "secs": 67.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "crank_rod",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.02374,
+      "secs": 35.43,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "hook",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.01381,
+      "secs": 19.71,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "latch",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.025514,
+      "secs": 39.01,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "press",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.0355,
+      "secs": 52.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "toggle",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.05095,
+      "secs": 80.33,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "detail": "lid: solids 1 != 2",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.052372,
+      "secs": 80.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    }
+  ]
+}

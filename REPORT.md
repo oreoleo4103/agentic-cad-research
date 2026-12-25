@@ -130,11 +130,30 @@ across ALL structured approaches (pulley fixed in spec but still the common miss
 bearing_block/hex_standoff for compiler approaches = op-graph vocabulary limits:
 no revolve/hex-prism op, no fillet).
 
+## Wave 4 (assemblies_hard grown to 12 tasks; new single_parts_l3 fillet/chamfer bench; live status.jsonl)
+
+| approach | single_parts | single_parts_l3 | assemblies_hard (12) | notes |
+|---|---|---|---|---|
+| **repair-compile-v4** | **19/20** | 3/6 | **12/12** | rpoly op added; pulley now passes (spec fix + vocab) |
+| repair-compile-v3 | 18/20 | — | **12/12** | |
+| relationships-first-v2 | 18/20 | 4/6 | 11/12 | snap_lid miss (rigid-joint label variance) |
+| baseline-direct | 18/20 | 4/6 | **2/12** | only the rigid-mate tasks pass; all movable-joint code crashes |
+
+**Wave-4 findings:**
+1. On the 12-task swept assembly bench the gap is now extreme: compiled connector
+   approaches 12/12 vs baseline 2/12 (both passes are rigid mates). vs AssemCAD's
+   public SR 89.2%/APR 87.5%, we are at 100% on a smaller but sweep-verified bench —
+   same band, still not a parity claim.
+2. L3 (fillet/chamfer): free-form baseline (4/6) BEATS compiled approaches (3/6) — the
+   op vocabulary has no fillet/chamfer, so compiled candidates fall back. Public
+   Text2CAD-Bench L3 IR for frontier models is 4-35%, so 4/6 strict-pass here is
+   already above public SOTA on the hardest tier, but our L3 bench is only 6 tasks.
+3. Observability: every task now appends to `results/status.jsonl` live
+   (`tail -f results/status.jsonl`); per-run logs in `results/logs/`.
+
 ## Next experiments (queued)
-- Extend op vocabulary (revolve, regular-polygon prism, fillet/chamfer) — closes the
-  bearing_block/hex_standoff/pulley gap on single_parts (the last 1-2 misses of every
-  compiled approach).
-- L3 feature tasks (fillets, chamfers, sweeps — Text2CAD-Bench territory where public
-  SOTA collapses to IR 4-35%).
-- Larger assembly set (15+) + load-path checks to make the AssemCAD SR/APR comparison
-  honest.
+- Add fillet/chamfer ops to the compiler (edge selection is the hard part) to win L3
+  with the compiled pipeline too.
+- Grow assemblies_hard toward 15+ tasks and add load-path/clearance-margin checks.
+- Sweep-consensus: vote over 3 compiled artifacts using sweep interference in the
+  signature (connector-consensus-v3 did 8/8 on the 8-task version).

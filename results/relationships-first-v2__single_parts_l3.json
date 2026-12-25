@@ -1,0 +1,104 @@
+{
+  "approach": "relationships-first-v2",
+  "benchmark": "single_parts_l3",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.37017,
+  "summary": {
+    "n": 6,
+    "passed": 4,
+    "pass_rate": 0.667,
+    "exec_ok": 4,
+    "total_cost_usd": 0.3702,
+    "cost_per_task_usd": 0.0617
+  },
+  "rows": [
+    {
+      "task_id": "fillet_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.111506,
+      "secs": 146.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19132.432
+      }
+    },
+    {
+      "task_id": "chamfer_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.102638,
+      "secs": 136.76,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14996.0
+      }
+    },
+    {
+      "task_id": "fillet_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.069442,
+      "secs": 107.03,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 17412.801
+      }
+    },
+    {
+      "task_id": "chamfer_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler",
+      "cost_usd": 0.086584,
+      "secs": 141.16,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16287.11
+      }
+    },
+    {
+      "task_id": "fillet_pocket",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "chamfer_standoff",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    }
+  ]
+}
