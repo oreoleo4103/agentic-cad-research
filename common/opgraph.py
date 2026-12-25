@@ -31,6 +31,9 @@ def _op_lines(op: dict) -> str:
     elif kind == "poly":
         pts = ", ".join(f"({p[0]}, {p[1]})" for p in op["pts"])
         expr = f"Pos({pos[0]}, {pos[1]}, {pos[2]}) * extrude(Polygon({pts}), {op['h']})"
+    elif kind == "rpoly":
+        expr = (f"Pos({pos[0]}, {pos[1]}, {pos[2]}) * "
+                f"extrude(RegularPolygon({op['radius']}, {op['sides']}), {op['h']})")
     else:
         raise ValueError(f"unknown op {kind!r}")
     return expr

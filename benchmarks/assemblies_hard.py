@@ -380,6 +380,181 @@ TASKS = [
     }
   },
   {
+    "id": "hook",
+    "prompt": "A base plate 40 x 30 x 6 and an L-shaped hook (no motion, rigid mate): vertical leg 8 x 10 x 20 at x 45..53, y 10..20, z 0..20 (0.5+ mm clear of the base which spans x 0..40) plus a barb 14 x 6 x 8 at x 45..59, y 20..26, z 12..20, fused to the leg. Rigid joint 'hook' on base, rigid 'hook_c' on hook. Parts: base, hook.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          40.0,
+          30.0,
+          6.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "hook",
+        "bbox": [
+          14.0,
+          16.0,
+          20.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "RigidJoint",
+        "parent": "base",
+        "child": "hook"
+      }
+    ],
+    "mates": [],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
+    "id": "latch",
+    "prompt": "A latch: base 50 x 30 x 8 with a catch slot 14 x 6 cut through (x 30..44, y 12..18, full height); pawl 6 x 6 x 16 standing on the base top at the slot, x 33..39, y 12..18, z 8..24. Revolute 'pivot' on base, axis Y through (33, 15, 8), range 0..-40, 0 = rest; sweep must stay clear. Parts: base, pawl. Rigid 'pivot_c' on pawl.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          50.0,
+          30.0,
+          8.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "pawl",
+        "bbox": [
+          6.0,
+          6.0,
+          16.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "RevoluteJoint",
+        "parent": "base",
+        "child": "pawl",
+        "angular_range": [
+          0,
+          -40
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "pivot",
+        "pivot_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
+    "id": "press",
+    "prompt": "A press: base 60 x 40 x 10 with a through hole radius 7 at (30, 20); plunger cylinder radius 6, height 30, at rest with its tip 0.5 mm above the base top (z 10.5..40.5). Linear joint 'press' on base along +Z through (30, 20, 10), range 0..20 mm (plunger tip enters the hole, 1 mm radial clearance). Parts: base, plunger. Rigid 'press_c' on plunger.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          60.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "plunger",
+        "bbox": [
+          12.0,
+          12.0,
+          30.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "LinearJoint",
+        "parent": "base",
+        "child": "plunger",
+        "linear_range": [
+          0,
+          20
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "press",
+        "press_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
+    "id": "toggle",
+    "prompt": "A toggle switch: base 60 x 24 x 8; lever 6 x 8 x 30 standing on the base top at the +X end (x 57..63, y 8..16, z 8..38). Revolute 'toggle' on base, axis Y through (57, 12, 8), range 0..-60, 0 = rest; sweep must stay clear of the base. Parts: base, lever. Rigid 'toggle_c' on lever.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          60.0,
+          24.0,
+          8.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "lever",
+        "bbox": [
+          6.0,
+          8.0,
+          30.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "RevoluteJoint",
+        "parent": "base",
+        "child": "lever",
+        "angular_range": [
+          0,
+          -60
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "toggle",
+        "toggle_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
     "id": "snap_lid",
     "prompt": "A snap-on lid on a tray: base tray 60 x 40 x 12, 3 mm walls/floor (cavity x 3..57, y 3..37, z 3..12). Lid: plate 60 x 40 x 4 at z 12..16 plus a border ring around the base top: outer 64.4 x 44.4, inner opening 60.4 x 40.4 (0.2 mm clearance per side), ring z 8..13, fused to the plate. Rigid joint 'snap' on base, rigid 'snap_c' on lid (no motion). Parts: base, lid.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
     "parts": [

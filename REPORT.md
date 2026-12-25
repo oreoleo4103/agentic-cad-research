@@ -131,9 +131,10 @@ bearing_block/hex_standoff for compiler approaches = op-graph vocabulary limits:
 no revolve/hex-prism op, no fillet).
 
 ## Next experiments (queued)
-- Extend op vocabulary (revolve, regular-polygon prism, fillet/chamfer) to close the
-  bearing_block/hex_standoff/pulley gap on single_parts.
+- Extend op vocabulary (revolve, regular-polygon prism, fillet/chamfer) — closes the
+  bearing_block/hex_standoff/pulley gap on single_parts (the last 1-2 misses of every
+  compiled approach).
 - L3 feature tasks (fillets, chamfers, sweeps — Text2CAD-Bench territory where public
   SOTA collapses to IR 4-35%).
-- world-model self-consistency on assemblies (worldmodel-v3 rerun after a
-  robustness fix: uncompilable artifact -> raise -> fallback).
+- Larger assembly set (15+) + load-path checks to make the AssemCAD SR/APR comparison
+  honest.
