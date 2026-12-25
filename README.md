@@ -1,7 +1,15 @@
 # agentic-cad-research
 
-Local research lab for LLM-driven parametric CAD (build123d/CadQuery) and multi-part
-assemblies: new approaches designed by an LLM session, benchmarked locally.
+Local research lab for LLM-driven parametric CAD and multi-part assemblies.
+Benchmarks run locally; an LLM session designs wild approaches and tests them.
+
+## Layout (filled in by the research session)
+
+- `approaches/<name>/` — one folder per approach. A smart model writes the plan into
+  `PLAN.md` there; a normal model (e.g. GLM-5.3-Flash-class) implements the execution
+  according to that plan.
+- `common/` — resources every approach needs (harness, prompts, runners).
+- (benchmarks, results, REPORT.md — created by the session as needed)
 
 ## License
 
