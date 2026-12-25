@@ -1,0 +1,385 @@
+{
+  "approach": "consensus-plan-v2",
+  "benchmark": "single_parts",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 20,
+  "total_cost_usd": 0.629208,
+  "summary": {
+    "n": 20,
+    "passed": 18,
+    "pass_rate": 0.9,
+    "exec_ok": 19,
+    "total_cost_usd": 0.6292,
+    "total_secs": 1412.7,
+    "cost_per_task_usd": 0.0315
+  },
+  "rows": [
+    {
+      "task_id": "box_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.013644,
+      "secs": 47.12,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28800.0
+      }
+    },
+    {
+      "task_id": "l_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.041375,
+      "secs": 88.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6128.761
+      }
+    },
+    {
+      "task_id": "spacer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.015726,
+      "secs": 39.7,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12566.371
+      }
+    },
+    {
+      "task_id": "flanged_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.018649,
+      "secs": 40.5,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16022.123
+      }
+    },
+    {
+      "task_id": "pocket_box",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.032887,
+      "secs": 57.63,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38400.0
+      }
+    },
+    {
+      "task_id": "u_channel",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.031004,
+      "secs": 67.3,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26400.0
+      }
+    },
+    {
+      "task_id": "t_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.070563,
+      "secs": 130.26,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          56.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7148.708
+      }
+    },
+    {
+      "task_id": "angle_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.064556,
+      "secs": 113.8,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3944.761
+      }
+    },
+    {
+      "task_id": "knob",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.039383,
+      "secs": 93.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12806.952
+      }
+    },
+    {
+      "task_id": "pulley",
+      "ok": false,
+      "detail": "volume: got 24529.6 mm^3, want 27344.4 (+-3%)",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.040154,
+      "secs": 102.59,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24529.555
+      }
+    },
+    {
+      "task_id": "bearing_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.039835,
+      "secs": 80.92,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          25.000000000000007
+        ],
+        "solids": 1,
+        "volume_mm3": 49538.496
+      }
+    },
+    {
+      "task_id": "gusset",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.015031,
+      "secs": 44.93,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5830.354
+      }
+    },
+    {
+      "task_id": "tslot_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.027281,
+      "secs": 70.01,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28560.0
+      }
+    },
+    {
+      "task_id": "hex_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.023782,
+      "secs": 138.34,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          17.32050807568877,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3472.999
+      }
+    },
+    {
+      "task_id": "enclosure_lid",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.029341,
+      "secs": 54.43,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          50.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13920.0
+      }
+    },
+    {
+      "task_id": "boss_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.023829,
+      "secs": 51.66,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9643.806
+      }
+    },
+    {
+      "task_id": "wedge",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.025924,
+      "secs": 55.52,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24000.0
+      }
+    },
+    {
+      "task_id": "cone_nozzle",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "cross_clamp",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.047762,
+      "secs": 81.91,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12005.097
+      }
+    },
+    {
+      "task_id": "ribbed_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.028482,
+      "secs": 54.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          9.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14400.0
+      }
+    }
+  ]
+}

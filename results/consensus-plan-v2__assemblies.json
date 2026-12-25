@@ -1,0 +1,55 @@
+{
+  "approach": "consensus-plan-v2",
+  "benchmark": "assemblies",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 6,
+  "total_cost_usd": 0.068956,
+  "summary": {
+    "n": 6,
+    "passed": 0,
+    "pass_rate": 0.0,
+    "exec_ok": 0,
+    "total_cost_usd": 0.069,
+    "total_secs": 196.7,
+    "cost_per_task_usd": 0.0115
+  },
+  "rows": [
+    {
+      "task_id": "hinge",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "slider",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+zai-glm-5-3-flash x3",
+      "cost_usd": 0.068956,
+      "secs": 196.74,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 127, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "clevis",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "bottle_cap",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "rocker_link",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    }
+  ]
+}
