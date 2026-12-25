@@ -155,6 +155,10 @@ def main() -> int:
         print(f"[{args.approach}/{args.benchmark}] {task['id']}: "
               f"{'PASS' if ok else 'FAIL'} ({rows[-1]['secs']}s, ${cost:.4f}) "
               f"{detail if not ok else ''}", flush=True)
+        with (results_dir / "status.jsonl").open("a") as f:  # live progress stream
+            f.write(json.dumps({"ts": round(time.time(), 1), "approach": args.approach,
+                                "benchmark": args.benchmark, "task_id": task["id"], "ok": bool(ok),
+                                "cost_usd": round(cost, 6)}) + "\n")
 
     summary = bench.summarize(rows)
     out = {
