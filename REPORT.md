@@ -166,13 +166,25 @@ corner_bracket, pulley, bearing_block) fail for BOTH approaches — real headroo
 Note: gains come from approach architecture (artifact + compile + repair), not from
 hand-adding features; the op vocabulary stays at CAD-tool level.
 
-## Wave 6 (running): minimal-vocab-v6
-Same artifact+compile+repair architecture, but the vocabulary is restricted to
-primitives (box/cyl/cone/poly/rpoly + cut) — fillet/chamfer ops are REJECTED by the
-compiler. Tests whether the model can improvise bevels as poly cuts (architecture of
-decomposition, not extra tools) on all three benchmarks.
+## Wave 6: minimal-vocab-v6 (primitive-only vocabulary, fillet/chamfer rejected)
+
+| approach | single_parts (29) | l3 (10) | assemblies_hard (16) |
+|---|---|---|---|
+| minimal-vocab-v6 | 24/29 | 3/10 | **16/16** |
+| repair-compile-v5 (with fillet/chamfer tools) | 24/29 | **9/10** | 15/16 |
+
+**Finding:** architecture (artifact+compile+repair) is what wins assemblies —
+minimal-vocab hits 16/16 there with NO special tools. But on finishing features
+(fillet/chamfer) the model does NOT improvise well from primitives (3/10 vs 9/10):
+CAD-tool-level ops in the compiler are legitimate (a CAD program has these tools) and
+matter. Gains come from approach architecture, not from hand-adding features — the
+vocab stays at CAD-tool level.
+
+## Wave 7 (running): sweep-consensus-v7
+Consensus vote over 3 compiled connector artifacts with sweep interference in the
+signature, on all three expanded benchmarks.
 
 ## Next experiments (queued)
-- Sweep-consensus over compiled artifacts (vote incl. sweep interference).
 - Grow assemblies_hard further + clearance-margin metric.
-- Hard-part focus: dovetail/slot/corner tasks that fail everywhere.
+- Hard-part focus: dovetail_block / slotted_angle / corner_bracket / pulley /
+  bearing_block fail for every approach — real headroom on single parts.

@@ -1,0 +1,570 @@
+{
+  "approach": "minimal-vocab-v6",
+  "benchmark": "single_parts",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 29,
+  "total_cost_usd": 0.439366,
+  "summary": {
+    "n": 29,
+    "passed": 24,
+    "pass_rate": 0.828,
+    "exec_ok": 29,
+    "total_cost_usd": 0.4394,
+    "total_secs": 735.5,
+    "cost_per_task_usd": 0.0152
+  },
+  "rows": [
+    {
+      "task_id": "box_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.002648,
+      "secs": 5.36,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28800.0
+      }
+    },
+    {
+      "task_id": "l_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016468,
+      "secs": 24.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6128.761
+      }
+    },
+    {
+      "task_id": "spacer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004648,
+      "secs": 8.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12566.371
+      }
+    },
+    {
+      "task_id": "flanged_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005096,
+      "secs": 8.49,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16022.123
+      }
+    },
+    {
+      "task_id": "pocket_box",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00482,
+      "secs": 7.83,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38400.0
+      }
+    },
+    {
+      "task_id": "u_channel",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005982,
+      "secs": 9.62,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26400.0
+      }
+    },
+    {
+      "task_id": "t_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.036898,
+      "secs": 59.02,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          56.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7148.708
+      }
+    },
+    {
+      "task_id": "angle_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014886,
+      "secs": 23.21,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3944.761
+      }
+    },
+    {
+      "task_id": "knob",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00474,
+      "secs": 9.13,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12806.952
+      }
+    },
+    {
+      "task_id": "pulley",
+      "ok": false,
+      "detail": "volume: got 24626.8 mm^3, want 27344.4 (+-3%)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.061434,
+      "secs": 104.48,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.00000000000036,
+          60.00000000000036,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24626.819
+      }
+    },
+    {
+      "task_id": "bearing_block",
+      "ok": false,
+      "detail": "volume: got 58586.3 mm^3, want 49538.5 (+-3%)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.035868,
+      "secs": 58.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 58586.283
+      }
+    },
+    {
+      "task_id": "gusset",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00768,
+      "secs": 12.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5830.354
+      }
+    },
+    {
+      "task_id": "tslot_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005644,
+      "secs": 9.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28560.0
+      }
+    },
+    {
+      "task_id": "hex_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003996,
+      "secs": 8.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          17.32050807568877,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3472.999
+      }
+    },
+    {
+      "task_id": "enclosure_lid",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004026,
+      "secs": 8.83,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          50.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13920.0
+      }
+    },
+    {
+      "task_id": "boss_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007006,
+      "secs": 11.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9643.806
+      }
+    },
+    {
+      "task_id": "wedge",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004706,
+      "secs": 11.08,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24000.0
+      }
+    },
+    {
+      "task_id": "cone_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006392,
+      "secs": 11.34,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 15190.909
+      }
+    },
+    {
+      "task_id": "cross_clamp",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.017332,
+      "secs": 25.86,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12005.097
+      }
+    },
+    {
+      "task_id": "stepped_shaft",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005076,
+      "secs": 9.19,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          24.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9424.778
+      }
+    },
+    {
+      "task_id": "hex_nut",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00514,
+      "secs": 12.14,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          20.784609690826528,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2413.907
+      }
+    },
+    {
+      "task_id": "flange_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006256,
+      "secs": 9.91,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15079.645
+      }
+    },
+    {
+      "task_id": "dovetail_block",
+      "ok": false,
+      "detail": "volume: got 27904.0 mm^3, want 25440.0 (+-3%)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.045574,
+      "secs": 63.66,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          30.0,
+          16.0
+        ],
+        "solids": 1,
+        "volume_mm3": 27904.0
+      }
+    },
+    {
+      "task_id": "slotted_angle",
+      "ok": false,
+      "detail": "solids: got 2, want 1",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.019374,
+      "secs": 30.86,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 2,
+        "volume_mm3": 3456.0
+      }
+    },
+    {
+      "task_id": "grid_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00958,
+      "secs": 14.95,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11151.77
+      }
+    },
+    {
+      "task_id": "washer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003818,
+      "secs": 7.64,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2023.186
+      }
+    },
+    {
+      "task_id": "ring_groove",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.048552,
+      "secs": 102.39,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8029.911
+      }
+    },
+    {
+      "task_id": "corner_bracket",
+      "ok": false,
+      "detail": "volume: got 8250.0 mm^3, want 8875.0 (+-3%)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.040216,
+      "secs": 57.37,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8250.0
+      }
+    },
+    {
+      "task_id": "ribbed_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00551,
+      "secs": 9.12,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          9.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14400.0
+      }
+    }
+  ]
+}
