@@ -1,0 +1,93 @@
+"""repair-compile-v3: connector+opgraph artifact -> compile -> execute -> on failure
+repair the ARTIFACT (not the code) and recompile. See PLAN.md."""
+from __future__ import annotations
+
+import json
+
+MODEL = "mistral-large-4"
+PLANNER_MODEL = "mistral-large-4"
+FALLBACK_MODEL = "zai-glm-5-3-flash"
+MAX_REPAIRS = 2
+
+SYSTEM = ("You are an expert CAD relationships+geometry planner. Decide the mate/connectors "
+          "graph FIRST, then part geometry as primitive ops. Output ONLY one JSON object.")
+
+FALLBACK_SYSTEM = ("You are an expert build123d programmer (algebra mode, `from build123d import *`). "
+                   "Python stdlib only, no I/O, < 60 s. Output exactly one fenced python block.")
+
+PART_CONTRACT = "Assign the final solid to a module-level variable named `part`."
+ASM_CONTRACT = (
+    "Build each part in its rest pose; assign `bodies = {\"name\": shape, ...}` with exactly the given "
+    "part names; create the joints with `to_part=<part>` and assign `mates = [[parent_label, child_label], ...]`."
+)
+
+GRAPH_PROMPT = """Task: {prompt}
+
+Output ONLY one JSON object. For an ASSEMBLY (part names: {part_names}):
+{{
+ "connectors": [{{"id": "c1", "part_a": <parent>, "part_b": <child>,
+   "joint_type": "RevoluteJoint"|"LinearJoint"|"RigidJoint",
+   "axis_point": [x,y,z], "axis_dir": [x,y,z], "range": [a,b], "mate_point": [x,y,z], "clearance_mm": c}}],
+ "parts": {{"<name>": [op, ...]}}
+}}
+For a SINGLE part: {{"part": [op, ...]}}.
+Op vocabulary (mm; pos = min corner for box/poly, axis-base centre for cyl/cone; "cut": true subtracts):
+ {{"op": "box", "dims": [x,y,z], "pos": [x,y,z]}}
+ {{"op": "cyl", "r": r, "h": h, "pos": [x,y,z]}}
+ {{"op": "cone", "r1": r, "r2": r, "h": h, "pos": [x,y,z]}}
+ {{"op": "poly", "pts": [[x,y],...], "h": h, "pos": [x,y,z]}}
+Base op first, cuts after."""
+
+REPAIR_PROMPT = """Task: {prompt}
+
+Your previous artifact failed to compile/execute:
+```json
+{artifact}
+```
+Error:
+{error}
+
+Output the CORRECTED artifact as one JSON object (same schema), fixing the error and keeping
+the geometry/mates as specified."""
+
+
+def run_task(task: dict, llm) -> tuple[str, float, str]:
+    from common.llm import extract_code
+    from common.opgraph import compile_graph, _extract_json
+    from common.runner import execute_code
+
+    is_asm = "parts" in task
+    mode = "assembly" if is_asm else "part"
+    contract = ASM_CONTRACT if is_asm else PART_CONTRACT
+    part_names = ", ".join(p["name"] for p in task["parts"]) if is_asm else ""
+    c0 = llm.last_cost
+    user = GRAPH_PROMPT.format(prompt=task["prompt"], part_names=part_names)
+    artifact_text = None
+    code = None
+    for attempt in range(MAX_REPAIRS + 1):
+        if attempt == 0:
+            text, _ = llm.chat(PLANNER_MODEL, [
+                {"role": "system", "content": SYSTEM}, {"role": "user", "content": user}], temperature=0.0)
+        else:
+            text, _ = llm.chat(PLANNER_MODEL, [
+                {"role": "system", "content": SYSTEM},
+                {"role": "user", "content": REPAIR_PROMPT.format(
+                    prompt=task["prompt"], artifact=artifact_text[:4000], error=err[-1200:])},
+            ], temperature=0.0)
+        artifact_text = text
+        try:
+            code = compile_graph(_extract_json(text))
+        except Exception as e:
+            err = f"compile error: {e}"
+            continue
+        report = execute_code(code, mode)
+        if report.get("ok"):
+            break
+        err = str(report.get("error", ""))
+    if code is None:
+        text, _ = llm.chat(FALLBACK_MODEL, [
+            {"role": "system", "content": FALLBACK_SYSTEM},
+            {"role": "user", "content": f"{task['prompt']}\n\nCode contract: {contract}"},
+        ], temperature=0.0)
+        return extract_code(text), llm.last_cost - c0, f"{FALLBACK_MODEL}(fallback)"
+    return code, llm.last_cost - c0, f"{PLANNER_MODEL}+compiler(repair<={MAX_REPAIRS})"

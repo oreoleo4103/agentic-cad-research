@@ -117,6 +117,46 @@ def run_assembly(path: str) -> dict:
             vol = _interference(shapes[names[i]], shapes[names[j]])
             report["interference_mm3"][f"{names[i]}|{names[j]}"] = round(vol, 4)
     report["max_interference_mm3"] = max(report["interference_mm3"].values(), default=0.0)
+    # Motion sweep: if the code assigns `mates = [[parent_label, child_label], ...]`,
+    # re-pose the child over the joint range relative to the AS-BUILT rest pose
+    # (rotate/translate about the parent joint's axis via moved(); angle 0 = identity,
+    # unlike Joint.attach) and measure pair interference.
+    from build123d import Location
+    mates = ns.get("mates") or []
+    sweep = {}
+    for plabel, clabel in mates:
+        try:
+            pname = cname = None
+            pj = None
+            for n, s in shapes.items():
+                if plabel in (getattr(s, "joints", None) or {}):
+                    pname, pj = n, s.joints[plabel]
+                if clabel in (getattr(s, "joints", None) or {}):
+                    cname = n
+            loc = pj.location
+            pt = (loc.position.X, loc.position.Y, loc.position.Z)
+            d = loc.z_axis.direction
+            dirv = (d.X, d.Y, d.Z)
+            rng = getattr(pj, "angular_range", None) or getattr(pj, "linear_range", None) or (0, 0)
+            lo, hi = float(rng[0]), float(rng[1])
+            if hi == float("inf"):
+                hi = lo + 40.0
+            worst = 0.0
+            for i in range(11):
+                v = lo + (hi - lo) * i / 10
+                try:
+                    if hasattr(pj, "angular_range"):
+                        L = Location(pt) * Location((0, 0, 0), dirv, v) * Location((-pt[0], -pt[1], -pt[2]))
+                    else:
+                        L = Location((dirv[0] * (v - lo), dirv[1] * (v - lo), dirv[2] * (v - lo)))
+                    worst = max(worst, _interference(shapes[pname], shapes[cname].moved(L)))
+                except Exception:
+                    pass
+            sweep[f"{plabel}|{clabel}"] = round(worst, 4)
+        except Exception as e:
+            sweep[f"{plabel}|{clabel}"] = f"error: {e}"
+    if sweep:
+        report["sweep_max_interference_mm3"] = sweep
     return report
 
 

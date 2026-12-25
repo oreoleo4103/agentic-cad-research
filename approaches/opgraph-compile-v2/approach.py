@@ -74,6 +74,13 @@ def compile_graph(graph: dict) -> str:
                 sym = "-=" if op.get("cut") else "+="
                 lines.append(f"{name} {sym} {_op_lines(op)}")
         lines.append("bodies = {" + ", ".join(f'"{n}": {n}' for n in graph["parts"]) + "}")
+        mates = []
+        for j in graph.get("joints", []):
+            if j["type"] != "RigidJoint":
+                mates.append((j["label"], j["label"] + "_c"))
+            else:
+                mates.append((j["label"], j["label"] + "_c"))
+        lines.append("mates = [" + ", ".join(f'("{a}", "{b}")' for a, b in mates) + "]")
         for j in graph.get("joints", []):
             label, jtype = j["label"], j["type"]
             ap, ad = j.get("axis_point", [0, 0, 0]), j.get("axis_dir", [0, 0, 1])
@@ -90,10 +97,14 @@ def compile_graph(graph: dict) -> str:
                 lines.append(f'RevoluteJoint(label="{label}", to_part={j["parent"]}, '
                              f'axis=Axis(({ap[0]}, {ap[1]}, {ap[2]}), ({ad[0]}, {ad[1]}, {ad[2]})), '
                              f'angular_range=({rng[0]}, {rng[1]}))')
+                lines.append(f'RigidJoint(label="{label}_c", to_part={j["child"]}, '
+                             f'joint_location=Location(({mp[0]}, {mp[1]}, {mp[2]})))')
             elif jtype == "LinearJoint":
                 lines.append(f'LinearJoint(label="{label}", to_part={j["parent"]}, '
                              f'axis=Axis(({ap[0]}, {ap[1]}, {ap[2]}), ({ad[0]}, {ad[1]}, {ad[2]})), '
                              f'linear_range=({rng[0]}, {rng[1]}))')
+                lines.append(f'RigidJoint(label="{label}_c", to_part={j["child"]}, '
+                             f'joint_location=Location(({mp[0]}, {mp[1]}, {mp[2]})))')
             else:
                 raise ValueError(f"unknown joint {jtype!r}")
     else:  # single part

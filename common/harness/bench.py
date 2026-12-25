@@ -105,7 +105,7 @@ def main() -> int:
     if args.n:
         tasks = tasks[: args.n]
 
-    mode = "assembly" if args.benchmark == "assemblies" else "part"
+    mode = getattr(bench, "MODE", "assembly" if args.benchmark.startswith("assembl") else "part")
 
     llm = None
     if not args.offline:
