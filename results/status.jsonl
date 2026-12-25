@@ -105,3 +105,4 @@
 {"ts": 1798225805.2, "approach": "baseline-direct", "benchmark": "assemblies_hard", "task_id": "double_hinge", "ok": false, "cost_usd": 0.026712}
 {"ts": 1798225920.5, "approach": "baseline-direct", "benchmark": "assemblies_hard", "task_id": "v_slider", "ok": false, "cost_usd": 0.0776}
 {"ts": 1798226042.8, "approach": "baseline-direct", "benchmark": "assemblies_hard", "task_id": "snap_lid", "ok": true, "cost_usd": 0.079744}
+{"ts": 1798226062.8, "approach": "minimal-vocab-v6", "benchmark": "single_parts", "task_id": "box_plate", "ok": true, "cost_usd": 0.002648}

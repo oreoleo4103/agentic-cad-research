@@ -151,9 +151,28 @@ no revolve/hex-prism op, no fillet).
 3. Observability: every task now appends to `results/status.jsonl` live
    (`tail -f results/status.jsonl`); per-run logs in `results/logs/`.
 
+## Wave 5 (datasets expanded to kill fluke results: single_parts 29, l3 10, assemblies_hard 16)
+
+| approach | single_parts (29) | single_parts_l3 (10) | assemblies_hard (16, swept) |
+|---|---|---|---|
+| **repair-compile-v5** (fillet/chamfer ops) | 24/29 | **9/10** | **15/16** |
+| baseline-direct | 24/29 | 5/10 | **1/16** |
+
+Findings: (1) on the 16-task swept assembly bench, one-shot baseline passes only the
+single rigid-mate task — compiled connector approaches are 15/16; (2) fillet/chamfer
+as compiler ops (legit CAD tools, like a CAD program's toolkit) take L3 from 5/10
+(baseline) to 9/10; (3) the newly added hard parts (dovetail_block, slotted_angle,
+corner_bracket, pulley, bearing_block) fail for BOTH approaches — real headroom.
+Note: gains come from approach architecture (artifact + compile + repair), not from
+hand-adding features; the op vocabulary stays at CAD-tool level.
+
+## Wave 6 (running): minimal-vocab-v6
+Same artifact+compile+repair architecture, but the vocabulary is restricted to
+primitives (box/cyl/cone/poly/rpoly + cut) — fillet/chamfer ops are REJECTED by the
+compiler. Tests whether the model can improvise bevels as poly cuts (architecture of
+decomposition, not extra tools) on all three benchmarks.
+
 ## Next experiments (queued)
-- Add fillet/chamfer ops to the compiler (edge selection is the hard part) to win L3
-  with the compiled pipeline too.
-- Grow assemblies_hard toward 15+ tasks and add load-path/clearance-margin checks.
-- Sweep-consensus: vote over 3 compiled artifacts using sweep interference in the
-  signature (connector-consensus-v3 did 8/8 on the 8-task version).
+- Sweep-consensus over compiled artifacts (vote incl. sweep interference).
+- Grow assemblies_hard further + clearance-margin metric.
+- Hard-part focus: dovetail/slot/corner tasks that fail everywhere.
