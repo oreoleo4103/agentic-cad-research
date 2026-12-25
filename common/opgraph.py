@@ -34,6 +34,27 @@ def _op_lines(op: dict) -> str:
     elif kind == "rpoly":
         expr = (f"Pos({pos[0]}, {pos[1]}, {pos[2]}) * "
                 f"extrude(RegularPolygon({op['radius']}, {op['sides']}), {op['h']})")
+    elif kind in ("fillet", "chamfer"):
+        # post-op on the accumulated solid; edge selectors: "vertical", "top", "bottom",
+        # "z:<mm>" (horizontal edges at that height), "all"
+        sel = op.get("edges", "all")
+        r = op["radius"]
+        if sel == "vertical":
+            cond = "abs(e.tangent_at(0).Z) > 0.999"
+        elif sel == "top":
+            cond = "abs(e.center().Z - _bb.max.Z) < 1e-6"
+        elif sel == "bottom":
+            cond = "abs(e.center().Z - _bb.min.Z) < 1e-6"
+        elif sel.startswith("z:"):
+            z = sel[2:]
+            cond = f"abs(e.center().Z - {z}) < 1e-6 and abs(e.tangent_at(0).Z) < 1e-6"
+        else:
+            cond = "True"
+        fn = "fillet" if kind == "fillet" else "chamfer"
+        expr = (f"__import__('build123d').{fn}([e for e in part.edges() if {cond}], {r})"
+                if "part" else None)
+        # handled specially in compile_graph (needs the solid var name)
+        return ("__POST__", kind, cond, r)
     else:
         raise ValueError(f"unknown op {kind!r}")
     return expr
@@ -53,8 +74,14 @@ def compile_graph(graph: dict) -> str:
                 raise ValueError(f"no ops for part {name}")
             lines.append(f"{name} = {_op_lines(ops[0])}")
             for op in ops[1:]:
-                sym = "-=" if op.get("cut") else "+="
-                lines.append(f"{name} {sym} {_op_lines(op)}")
+                r = _op_lines(op)
+                if isinstance(r, tuple) and r[0] == "__POST__":
+                    _, kind, cond, rad = r
+                    lines.append(f"_bb = {name}.bounding_box()")
+                    lines.append(f"{name} = {kind}([e for e in {name}.edges() if {cond}], {rad})")
+                else:
+                    sym = "-=" if op.get("cut") else "+="
+                    lines.append(f"{name} {sym} {r}")
         lines.append("bodies = {" + ", ".join(f'"{n}": {n}' for n in graph["parts"]) + "}")
         mates = []
         for j in graph.get("joints", []):
@@ -95,8 +122,14 @@ def compile_graph(graph: dict) -> str:
             raise ValueError("no ops for part")
         lines.append(f"part = {_op_lines(ops[0])}")
         for op in ops[1:]:
-            sym = "-=" if op.get("cut") else "+="
-            lines.append(f"part {sym} {_op_lines(op)}")
+            r = _op_lines(op)
+            if isinstance(r, tuple) and r[0] == "__POST__":
+                _, kind, cond, rad = r
+                lines.append(f"_bb = part.bounding_box()")
+                lines.append(f"part = {kind}([e for e in part.edges() if {cond}], {rad})")
+            else:
+                sym = "-=" if op.get("cut") else "+="
+                lines.append(f"part {sym} {r}")
     return "\n".join(lines) + "\n"
 
 

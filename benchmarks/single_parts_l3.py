@@ -74,6 +74,58 @@ TASKS = [
     "volume_mm3": 38499.941
   },
   {
+    "id": "fillet_cyl",
+    "prompt": "A cylinder radius 18, height 14, with the circular top rim edge filleted radius 2.5 mm.",
+    "dims": {
+      "bbox": [
+        36.0,
+        36.0,
+        14.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 14103.277
+  },
+  {
+    "id": "chamfer_all_top",
+    "prompt": "A box 40 x 40 x 12 with the four top perimeter edges chamfered 1.5 mm.",
+    "dims": {
+      "bbox": [
+        40.0,
+        40.0,
+        12.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 19024.5
+  },
+  {
+    "id": "fillet_channel",
+    "prompt": "A U-channel: outer 50 x 40 x 24, base 6 thick, walls 6 thick, opening +Z (full 50 mm length in X). The two inner bottom edges (where the walls meet the base, at z=6) are filleted radius 3 mm.",
+    "dims": {
+      "bbox": [
+        50.0,
+        40.0,
+        24.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 22993.142
+  },
+  {
+    "id": "chamfer_cone_base",
+    "prompt": "A frustum cone: base radius 18, tip radius 9, height 22. The circular base edge (radius 18 at z=0) is chamfered 2 mm.",
+    "dims": {
+      "bbox": [
+        34.4855,
+        34.4855,
+        22.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 12864.078
+  },
+  {
     "id": "chamfer_standoff",
     "prompt": "A hexagonal standoff: regular hexagon circumradius 10 mm (6 sides), height 15. The six top edges are chamfered 1 mm.",
     "dims": {

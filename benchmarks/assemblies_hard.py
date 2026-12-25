@@ -555,6 +555,212 @@ TASKS = [
     }
   },
   {
+    "id": "swing_arm",
+    "prompt": "A swing arm: base 50 x 26 x 8; arm 8 x 6 x 34 standing on the base top at x 20..28, y 10..16, z 8..42, pivot at its bottom edge. Revolute 'swing' on base, axis Y through (20, 13, 8), range 0..-50, 0 = rest; sweep clear. Parts: base, arm. Rigid 'swing_c' on arm.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          50.0,
+          26.0,
+          8.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "arm",
+        "bbox": [
+          8.0,
+          6.0,
+          34.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "RevoluteJoint",
+        "parent": "base",
+        "child": "arm",
+        "angular_range": [
+          0,
+          -50
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "swing",
+        "swing_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
+    "id": "jackscrew",
+    "prompt": "A jack screw: base 50 x 30 x 10; screw cylinder radius 5, height 26 at (25, 15), rest z 10.5..36.5 (0.5 mm above base). Linear joint 'lift' on base along +Z through (25, 15, 10), range 0..15 mm. Parts: base, screw. Rigid 'lift_c' on screw.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          50.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "screw",
+        "bbox": [
+          10.0,
+          10.0,
+          26.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "LinearJoint",
+        "parent": "base",
+        "child": "screw",
+        "linear_range": [
+          0,
+          15
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "lift",
+        "lift_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
+    "id": "double_hinge",
+    "prompt": "A double hinge (3 parts): base 70 x 20 x 6 (z 0..6); leafA 25 x 8 x 5 on top at x 5..30, y 6..14, z 6..11; leafB 25 x 8 x 5 at x 30..55, y 6..14, z 11..16. Revolute 'hA' on base, axis Y through (5, 10, 6), range 0..-35; revolute 'hB' on leafA, axis Y through (30, 10, 11), range 0..-35. Rigid 'hA_c' on leafA, 'hB_c' on leafB. Parts: base, leafA, leafB.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "base",
+        "bbox": [
+          70.0,
+          20.0,
+          6.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "leafA",
+        "bbox": [
+          25.0,
+          8.0,
+          5.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "leafB",
+        "bbox": [
+          25.0,
+          8.0,
+          5.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "RevoluteJoint",
+        "parent": "base",
+        "child": "leafA",
+        "angular_range": [
+          0,
+          -35
+        ]
+      },
+      {
+        "type": "RevoluteJoint",
+        "parent": "leafA",
+        "child": "leafB",
+        "angular_range": [
+          0,
+          -35
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "hA",
+        "hA_c"
+      ],
+      [
+        "hB",
+        "hB_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
+    "id": "v_slider",
+    "prompt": "A vertical slider: rail 30 x 24 x 60 with a vertical slot 12 x 12 (x 9..21, y 6..18) through the full height; block 10 x 10 x 16 inside the slot at z 30..46 with a tongue 10 x 10 x 6 below it (z 24..30). Linear joint 'vslide' on rail along +Z through (15, 12, 30), range 0..20 mm, 0 = rest. Parts: rail, block. Rigid 'vslide_c' on block.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
+    "parts": [
+      {
+        "name": "rail",
+        "bbox": [
+          30.0,
+          24.0,
+          60.0
+        ],
+        "solids": 1
+      },
+      {
+        "name": "block",
+        "bbox": [
+          10.0,
+          10.0,
+          22.0
+        ],
+        "solids": 1
+      }
+    ],
+    "joints": [
+      {
+        "type": "LinearJoint",
+        "parent": "rail",
+        "child": "block",
+        "linear_range": [
+          0,
+          20
+        ]
+      }
+    ],
+    "mates": [
+      [
+        "vslide",
+        "vslide_c"
+      ]
+    ],
+    "rest_interference_max_mm3": 1.0,
+    "sweep_interference_max_mm3": 5.0,
+    "tol": {
+      "bbox_mm": 2.0
+    }
+  },
+  {
     "id": "snap_lid",
     "prompt": "A snap-on lid on a tray: base tray 60 x 40 x 12, 3 mm walls/floor (cavity x 3..57, y 3..37, z 3..12). Lid: plate 60 x 40 x 4 at z 12..16 plus a border ring around the base top: outer 64.4 x 44.4, inner opening 60.4 x 40.4 (0.2 mm clearance per side), ring z 8..13, fused to the plate. Rigid joint 'snap' on base, rigid 'snap_c' on lid (no motion). Parts: base, lid.\n\nCode contract: write ONE build123d python script (algebra mode, `from build123d import *`, python stdlib only, no file/network I/O, < 60 s). Build each part in its REST pose as described, assign `bodies = {\"name\": shape, ...}` with exactly the given part names. Create joints with `to_part=<part>` (RevoluteJoint/LinearJoint on the parent part with its axis and range; RigidJoint on the child part with joint_location at the mate point) and also assign `mates = [[parent_joint_label, child_joint_label], ...]` for every MOVABLE joint so the verifier can sweep it. Do not move parts after building.",
     "parts": [

@@ -129,7 +129,7 @@ TASKS = [
   },
   {
     "id": "pulley",
-    "prompt": "A pulley: cylinder diameter 60 mm, width 12 mm, central through-bore diameter 20 mm, and a circumferential rectangular groove centered on the width: an annular cut of cross-section 4 mm along Z (z 4..8) x 4 mm radial depth (groove floor radius 26 mm); the rim walls at z<4 and z>8 stay full radius 30.",
+    "prompt": "A pulley: cylinder diameter 60 mm, width 12 mm, central through-bore diameter 20 mm, and a circumferential rectangular groove centered on the width: 8 mm wide, 4 mm deep (groove floor radius 26 mm).",
     "dims": {
       "bbox": [
         60.0,
@@ -256,6 +256,123 @@ TASKS = [
     },
     "solids": 1,
     "volume_mm3": 12005.097
+  },
+  {
+    "id": "stepped_shaft",
+    "prompt": "A stepped shaft along Z: cylinder radius 8, height 30 (z 0..30), on top a cylinder radius 12, height 10 (z 30..40); concentric through-hole radius 3.",
+    "dims": {
+      "bbox": [
+        24.0,
+        24.0,
+        40.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 9424.778
+  },
+  {
+    "id": "hex_nut",
+    "prompt": "A hex nut: regular hexagonal prism circumradius 12 mm (6 sides), height 10, with a concentric through-hole radius 6.5 mm.",
+    "dims": {
+      "bbox": [
+        24.0,
+        20.7846,
+        10.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 2413.907
+  },
+  {
+    "id": "flange_plate",
+    "prompt": "A round flange plate: cylinder radius 30, thickness 6, central through-hole radius 8, and four through-holes radius 3 on a bolt circle of radius 22 at 45, 135, 225, 315 degrees.",
+    "dims": {
+      "bbox": [
+        60.0,
+        60.0,
+        6.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 15079.645
+  },
+  {
+    "id": "dovetail_block",
+    "prompt": "A block 60 (X) x 30 (Y) x 16 (Z) with a dovetail groove running the full 60 mm along X, centered in Y: opening 7 mm wide at the top (y 11.5..18.5 at z=16), widening to 10 mm at z=8 (y 10..20), i.e. trapezoid cross-section (10,8)-(20,8)-(17,16)-(13,16) in (y,z).",
+    "dims": {
+      "bbox": [
+        60.0,
+        30.0,
+        16.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 25440.0
+  },
+  {
+    "id": "slotted_angle",
+    "prompt": "An angle (L in plan) 6 mm thick, footprint 50 x 50 (legs 50 x 8 each sharing the corner), with a through-slot 20 x 8 in the horizontal leg (x 20..40, through y 0..8).",
+    "dims": {
+      "bbox": [
+        50.0,
+        50.0,
+        6.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 3936.0
+  },
+  {
+    "id": "grid_plate",
+    "prompt": "A plate 60 x 40 x 5 with a 3 x 2 grid of through-holes radius 3: centers at x = 10, 30, 50 and y = 10, 30.",
+    "dims": {
+      "bbox": [
+        60.0,
+        40.0,
+        5.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 11151.77
+  },
+  {
+    "id": "washer",
+    "prompt": "A flat washer: outer radius 15, thickness 4, inner hole radius 8.",
+    "dims": {
+      "bbox": [
+        30.0,
+        30.0,
+        4.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 2023.186
+  },
+  {
+    "id": "ring_groove",
+    "prompt": "A cylinder radius 20, height 10, with central through-hole radius 10 and a circumferential groove 4 mm wide (z 3..7), 3 mm deep (floor radius 17).",
+    "dims": {
+      "bbox": [
+        40.0,
+        40.0,
+        10.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 8029.911
+  },
+  {
+    "id": "corner_bracket",
+    "prompt": "A 3D corner bracket from three 5 mm plates meeting at the origin corner: base 30 x 30 x 5 (z 0..5), back wall 30 x 5 x 25 at y 0..5 (z 5..30), side wall 5 x 5 x 25 at x 0..5 (z 5..30).",
+    "dims": {
+      "bbox": [
+        30.0,
+        30.0,
+        30.0
+      ]
+    },
+    "solids": 1,
+    "volume_mm3": 8875.0
   },
   {
     "id": "ribbed_plate",
