@@ -1,0 +1,554 @@
+{
+  "approach": "baseline-direct",
+  "benchmark": "single_parts",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 29,
+  "total_cost_usd": 0.447074,
+  "summary": {
+    "n": 29,
+    "passed": 24,
+    "pass_rate": 0.828,
+    "exec_ok": 27,
+    "total_cost_usd": 0.4471,
+    "total_secs": 692.5,
+    "cost_per_task_usd": 0.0154
+  },
+  "rows": [
+    {
+      "task_id": "box_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.000922,
+      "secs": 2.71,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28800.0
+      }
+    },
+    {
+      "task_id": "l_bracket",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.030534,
+      "secs": 49.93,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 286, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "spacer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.00798,
+      "secs": 12.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12566.371
+      }
+    },
+    {
+      "task_id": "flanged_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.00871,
+      "secs": 13.18,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16022.123
+      }
+    },
+    {
+      "task_id": "pocket_box",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.011374,
+      "secs": 19.98,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38400.0
+      }
+    },
+    {
+      "task_id": "u_channel",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.006524,
+      "secs": 10.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26400.0
+      }
+    },
+    {
+      "task_id": "t_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.014508,
+      "secs": 24.03,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          56.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7148.708
+      }
+    },
+    {
+      "task_id": "angle_bracket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.01136,
+      "secs": 16.59,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3944.761
+      }
+    },
+    {
+      "task_id": "knob",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.011504,
+      "secs": 18.17,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12806.952
+      }
+    },
+    {
+      "task_id": "pulley",
+      "ok": false,
+      "detail": "volume: got 24529.6 mm^3, want 27344.4 (+-3%)",
+      "model": "mistral-large-4",
+      "cost_usd": 0.004904,
+      "secs": 9.3,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24529.555
+      }
+    },
+    {
+      "task_id": "bearing_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.017966,
+      "secs": 29.42,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          25.00000000000001
+        ],
+        "solids": 1,
+        "volume_mm3": 49538.496
+      }
+    },
+    {
+      "task_id": "gusset",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.026606,
+      "secs": 37.96,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5830.354
+      }
+    },
+    {
+      "task_id": "tslot_block",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.010764,
+      "secs": 19.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28560.0
+      }
+    },
+    {
+      "task_id": "hex_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.023474,
+      "secs": 32.23,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          17.32050807568877,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3472.999
+      }
+    },
+    {
+      "task_id": "enclosure_lid",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.005786,
+      "secs": 9.81,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          50.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13920.0
+      }
+    },
+    {
+      "task_id": "boss_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.00804,
+      "secs": 14.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9643.806
+      }
+    },
+    {
+      "task_id": "wedge",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.029674,
+      "secs": 42.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 24000.0
+      }
+    },
+    {
+      "task_id": "cone_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.009154,
+      "secs": 14.07,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 15190.909
+      }
+    },
+    {
+      "task_id": "cross_clamp",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.024864,
+      "secs": 34.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12005.097
+      }
+    },
+    {
+      "task_id": "stepped_shaft",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.004166,
+      "secs": 6.53,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          24.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9424.778
+      }
+    },
+    {
+      "task_id": "hex_nut",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.00705,
+      "secs": 12.24,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          20.784609690826528,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2413.907
+      }
+    },
+    {
+      "task_id": "flange_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.00564,
+      "secs": 8.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15079.645
+      }
+    },
+    {
+      "task_id": "dovetail_block",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.072582,
+      "secs": 97.59,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 286, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "slotted_angle",
+      "ok": false,
+      "detail": "solids: got 2, want 1",
+      "model": "mistral-large-4",
+      "cost_usd": 0.008354,
+      "secs": 18.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          6.0
+        ],
+        "solids": 2,
+        "volume_mm3": 3456.0
+      }
+    },
+    {
+      "task_id": "grid_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.006366,
+      "secs": 9.79,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11151.77
+      }
+    },
+    {
+      "task_id": "washer",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.0025,
+      "secs": 4.57,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2023.186
+      }
+    },
+    {
+      "task_id": "ring_groove",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.008624,
+      "secs": 12.1,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8029.911
+      }
+    },
+    {
+      "task_id": "corner_bracket",
+      "ok": false,
+      "detail": "volume: got 11375.0 mm^3, want 8875.0 (+-3%)",
+      "model": "mistral-large-4",
+      "cost_usd": 0.04872,
+      "secs": 83.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11375.0
+      }
+    },
+    {
+      "task_id": "ribbed_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4",
+      "cost_usd": 0.018424,
+      "secs": 27.22,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          9.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14400.0
+      }
+    }
+  ]
+}

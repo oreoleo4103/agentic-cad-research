@@ -1,0 +1,185 @@
+{
+  "approach": "baseline-direct",
+  "benchmark": "assemblies_hard",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 16,
+  "total_cost_usd": 1.084872,
+  "summary": {
+    "n": 16,
+    "passed": 1,
+    "pass_rate": 0.062,
+    "exec_ok": 1,
+    "total_cost_usd": 1.0849,
+    "total_secs": 1521.7,
+    "cost_per_task_usd": 0.0678
+  },
+  "rows": [
+    {
+      "task_id": "hinge_sweep",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.051448,
+      "secs": 72.5,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "slider_sweep",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.078582,
+      "secs": 108.02,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "door",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.070026,
+      "secs": 96.33,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "double_link",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.085492,
+      "secs": 123.56,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "vise",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "pawl",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.079742,
+      "secs": 109.24,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "crank_rod",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.05515,
+      "secs": 77.22,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "hook",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.107092,
+      "secs": 129.61,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "latch",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.083978,
+      "secs": 114.69,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "press",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "toggle",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.111094,
+      "secs": 158.18,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "swing_arm",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.065676,
+      "secs": 103.43,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "jackscrew",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.112536,
+      "secs": 155.91,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "double_hinge",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.026712,
+      "secs": 35.39,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "v_slider",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4",
+      "cost_usd": 0.0776,
+      "secs": 115.32,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 167, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n                                                   ^^^^^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 84, in run_assembly\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "report": {}
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4",
+      "cost_usd": 0.079744,
+      "secs": 122.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0
+      }
+    }
+  ]
+}

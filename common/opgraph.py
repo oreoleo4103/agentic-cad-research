@@ -60,7 +60,7 @@ def _op_lines(op: dict) -> str:
     return expr
 
 
-def compile_graph(graph: dict) -> str:
+def compile_graph(graph: dict, allow_post_ops: bool = True) -> str:
     if "joints" not in graph and "connectors" in graph:
         graph = dict(graph)
         graph["joints"] = [{"parent": c["part_a"], "child": c["part_b"], "label": c.get("id", "c"),
@@ -75,6 +75,8 @@ def compile_graph(graph: dict) -> str:
             lines.append(f"{name} = {_op_lines(ops[0])}")
             for op in ops[1:]:
                 r = _op_lines(op)
+                if isinstance(r, tuple) and r[0] == "__POST__" and not allow_post_ops:
+                    raise ValueError(f"post-op {r[1]!r} not allowed in minimal vocabulary")
                 if isinstance(r, tuple) and r[0] == "__POST__":
                     _, kind, cond, rad = r
                     lines.append(f"_bb = {name}.bounding_box()")
