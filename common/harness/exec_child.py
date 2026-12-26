@@ -117,6 +117,18 @@ def run_assembly(path: str) -> dict:
             vol = _interference(shapes[names[i]], shapes[names[j]])
             report["interference_mm3"][f"{names[i]}|{names[j]}"] = round(vol, 4)
     report["max_interference_mm3"] = max(report["interference_mm3"].values(), default=0.0)
+    gaps = []
+    for i in range(len(names)):
+        for j in range(i + 1, len(names)):
+            ba, bb = shapes[names[i]].bounding_box(), shapes[names[j]].bounding_box()
+            g = 0.0
+            for lo_a, hi_a, lo_b, hi_b in ((ba.min.X, ba.max.X, bb.min.X, bb.max.X),
+                                            (ba.min.Y, ba.max.Y, bb.min.Y, bb.max.Y),
+                                            (ba.min.Z, ba.max.Z, bb.min.Z, bb.max.Z)):
+                if hi_a < lo_b: g = max(g, lo_b - hi_a)
+                elif hi_b < lo_a: g = max(g, lo_a - hi_b)
+            gaps.append(round(g, 3))
+    report["min_clearance_mm"] = min(gaps, default=0.0)
     # Motion sweep: if the code assigns `mates = [[parent_label, child_label], ...]`,
     # re-pose the child over the joint range relative to the AS-BUILT rest pose
     # (rotate/translate about the parent joint's axis via moved(); angle 0 = identity,

@@ -34,6 +34,21 @@ def _op_lines(op: dict) -> str:
     elif kind == "rpoly":
         expr = (f"Pos({pos[0]}, {pos[1]}, {pos[2]}) * "
                 f"extrude(RegularPolygon({op['radius']}, {op['sides']}), {op['h']})")
+    elif kind in ("prism_x", "prism_y", "prism_z"):
+        # pts are (u, v) in the plane NORMAL to the axis, in world (axis1, axis2):
+        # prism_x: (u,v) -> (Y, Z); prism_y: (X, Z); prism_z: (X, Y). Extruded `len` along the axis from pos.
+        ax = kind[-1]
+        if ax == "x":
+            rot, tpts = "Rot(0, 90, 0)", [(-v, u) for u, v in op["pts"]]
+            pos = [pos[0] + op["len"], pos[1], pos[2]]  # Rot(0,90,0) extrudes toward -X
+        elif ax == "y":
+            rot, tpts = "Rot(-90, 0, 0)", [(u, -v) for u, v in op["pts"]]
+        else:
+            rot, tpts = "Rot(0, 0, 0)", list(op["pts"])
+        pts = ", ".join(f"({q[0]}, {q[1]})" for q in tpts)
+        expr = (f"Pos({pos[0]}, {pos[1]}, {pos[2]}) * {rot} * "
+                f"extrude(Polygon({pts}), {op['len']})")
+        return ("__INTERSECT__", expr)
     elif kind in ("fillet", "chamfer"):
         # post-op on the accumulated solid; edge selectors: "vertical", "top", "bottom",
         # "z:<mm>" (horizontal edges at that height), "all"
@@ -75,6 +90,9 @@ def compile_graph(graph: dict, allow_post_ops: bool = True) -> str:
             lines.append(f"{name} = {_op_lines(ops[0])}")
             for op in ops[1:]:
                 r = _op_lines(op)
+                if isinstance(r, tuple) and r[0] == "__INTERSECT__":
+                    lines.append(f"part &= {r[1]}")
+                    continue
                 if isinstance(r, tuple) and r[0] == "__POST__" and not allow_post_ops:
                     raise ValueError(f"post-op {r[1]!r} not allowed in minimal vocabulary")
                 if isinstance(r, tuple) and r[0] == "__POST__":
@@ -125,6 +143,9 @@ def compile_graph(graph: dict, allow_post_ops: bool = True) -> str:
         lines.append(f"part = {_op_lines(ops[0])}")
         for op in ops[1:]:
             r = _op_lines(op)
+            if isinstance(r, tuple) and r[0] == "__INTERSECT__":
+                lines.append(f"part {'-=' if op.get('cut') else '&='} {r[1]}")
+                continue
             if isinstance(r, tuple) and r[0] == "__POST__":
                 _, kind, cond, rad = r
                 lines.append(f"_bb = part.bounding_box()")
