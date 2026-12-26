@@ -148,7 +148,8 @@ def main() -> int:
             "secs": round(time.time() - t0, 2),
             "exec_ok": report.get("ok", False),
             "exec_error": report.get("error", "")[:500] if not report.get("ok") else "",
-            "report": {k: report[k] for k in ("dims", "solids", "volume_mm3", "max_interference_mm3")
+            "report": {k: report[k] for k in ("dims", "solids", "volume_mm3", "max_interference_mm3",
+                                              "min_clearance_mm", "sweep_max_interference_mm3")
                        if k in report},
         })
         total_cost += cost

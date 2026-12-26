@@ -34,6 +34,12 @@ def _op_lines(op: dict) -> str:
     elif kind == "rpoly":
         expr = (f"Pos({pos[0]}, {pos[1]}, {pos[2]}) * "
                 f"extrude(RegularPolygon({op['radius']}, {op['sides']}), {op['h']})")
+    elif kind in ("cyl_x", "cyl_y"):
+        if kind == "cyl_x":
+            rot, shift = "Rot(0, 90, 0)", [pos[0] + op["h"], pos[1], pos[2]]
+        else:
+            rot, shift = "Rot(-90, 0, 0)", [pos[0], pos[1], pos[2]]
+        expr = f"Pos({shift[0]}, {shift[1]}, {shift[2]}) * {rot} * Solid.make_cylinder({op['r']}, {op['h']})"
     elif kind in ("prism_x", "prism_y", "prism_z"):
         # pts are (u, v) in the plane NORMAL to the axis, in world (axis1, axis2):
         # prism_x: (u,v) -> (Y, Z); prism_y: (X, Z); prism_z: (X, Y). Extruded `len` along the axis from pos.

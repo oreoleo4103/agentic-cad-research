@@ -848,4 +848,7 @@ def summarize(rows: list[dict]) -> dict:
     exec_ok = sum(1 for r in rows if r.get("exec_ok"))
     return {"n": n, "passed": passed, "pass_rate": round(passed / n, 3) if n else 0.0,
             "exec_ok": exec_ok, "total_cost_usd": round(cost, 4), "total_secs": round(secs, 1),
-            "cost_per_task_usd": round(cost / n, 4) if n else 0.0}
+            "cost_per_task_usd": round(cost / n, 4) if n else 0.0,
+            "min_clearance_mm": (lambda cl: round(min(cl), 3) if cl else None)(
+                [r["report"]["min_clearance_mm"] for r in rows
+                 if isinstance(r.get("report"), dict) and "min_clearance_mm" in r["report"]])}
