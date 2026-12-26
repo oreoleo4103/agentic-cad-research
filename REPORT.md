@@ -242,8 +242,17 @@ capability headroom, not spec bugs.
 | minimal-vocab-v6 | 24/29 | 3/10 | 16/16 |
 | baseline-direct | 25/29 | 5/10 | 1/16 |
 
+## Wave 10: sketch-first-v10 (sketch-first rule + prism profiles + cyl_x/cyl_y)
+
+| approach | single_parts (29) | l3 (10) | assemblies_hard (16) |
+|---|---|---|---|
+| sketch-first-v10 | 25/29 | 9/10 | **16/16** (min_clearance reported) |
+| repair-compile-v5 | **26/29** | 9/10 | 15/16 |
+
+bearing_block now passes (cyl_y saddle cut). Still failing everywhere: pulley (groove
+dims), dovetail_block (trapezoid prism not emitted), plus angle_bracket/wedge for v10
+(regressions from the sketch-first prompt shift). Assemblies saturated at 16/16.
+
 ## Next experiments (queued)
-- bearing_block/dovetail/pulley: sketch-first planner (explicit per-view profiles).
-- Clearance-margin metric (min pairwise gap at rest) now reported by the harness
-  (`min_clearance_mm` in assembly reports) — wire it into assemblies_hard summarize.
+- dovetail/pulley: give the planner the exact profile point lists to verify against.
 - Merge winner (repair-compile-v5 arch) into the main pipeline (see below).

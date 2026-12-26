@@ -1,0 +1,200 @@
+{
+  "approach": "sketch-first-v10",
+  "benchmark": "single_parts_l3",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 10,
+  "total_cost_usd": 0.2647,
+  "summary": {
+    "n": 10,
+    "passed": 9,
+    "pass_rate": 0.9,
+    "exec_ok": 9,
+    "total_cost_usd": 0.2647,
+    "cost_per_task_usd": 0.0265
+  },
+  "rows": [
+    {
+      "task_id": "fillet_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003304,
+      "secs": 5.66,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19138.195
+      }
+    },
+    {
+      "task_id": "chamfer_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003712,
+      "secs": 8.98,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14690.667
+      }
+    },
+    {
+      "task_id": "fillet_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02832,
+      "secs": 49.14,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0000001,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 17229.643
+      }
+    },
+    {
+      "task_id": "chamfer_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005286,
+      "secs": 8.41,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 16287.109
+      }
+    },
+    {
+      "task_id": "fillet_pocket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007416,
+      "secs": 10.49,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38499.941
+      }
+    },
+    {
+      "task_id": "fillet_cyl",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00414,
+      "secs": 6.15,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          36.0000001,
+          36.0,
+          14.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14103.277
+      }
+    },
+    {
+      "task_id": "chamfer_all_top",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003366,
+      "secs": 5.9,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.00000000000001,
+          40.00000000000001,
+          12.000000000000009
+        ],
+        "solids": 1,
+        "volume_mm3": 19024.5
+      }
+    },
+    {
+      "task_id": "fillet_channel",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.199872,
+      "secs": 281.25,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 68, in run_part\n    ns = runpy.run_path(path, run_name=\"__bench__\")\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 285, in run_path",
+      "report": {}
+    },
+    {
+      "task_id": "chamfer_cone_base",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004398,
+      "secs": 8.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          34.48546861711798,
+          34.48546861711798,
+          22.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 12864.078
+      }
+    },
+    {
+      "task_id": "chamfer_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004886,
+      "secs": 8.28,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.000000000000004,
+          17.320508075688778,
+          15.000000000000002
+        ],
+        "solids": 1,
+        "volume_mm3": 3868.269
+      }
+    }
+  ]
+}

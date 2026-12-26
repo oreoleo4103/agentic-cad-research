@@ -1,0 +1,295 @@
+{
+  "approach": "sketch-first-v10",
+  "benchmark": "assemblies_hard",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 16,
+  "total_cost_usd": 0.491462,
+  "summary": {
+    "n": 16,
+    "passed": 16,
+    "pass_rate": 1.0,
+    "exec_ok": 16,
+    "total_cost_usd": 0.4915,
+    "total_secs": 743.2,
+    "cost_per_task_usd": 0.0307,
+    "min_clearance_mm": 0.0
+  },
+  "rows": [
+    {
+      "task_id": "hinge_sweep",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.030114,
+      "secs": 52.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.5,
+        "sweep_max_interference_mm3": {
+          "hinge|hinge_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "slider_sweep",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02075,
+      "secs": 28.07,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "door",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016904,
+      "secs": 25.74,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.5,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "double_link",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03701,
+      "secs": 50.65,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "jA|jA_c": 0.0,
+          "jB|jB_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "vise",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.049702,
+      "secs": 82.78,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "pawl",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.028248,
+      "secs": 32.82,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "pivot|pivot_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "crank_rod",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.034184,
+      "secs": 52.17,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0,
+          "c2|c2_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "hook",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.025854,
+      "secs": 33.22,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 5.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "latch",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.028896,
+      "secs": 48.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "press",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03173,
+      "secs": 49.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.5,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "toggle",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.04434,
+      "secs": 69.57,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "toggle|toggle_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "swing_arm",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.023114,
+      "secs": 30.15,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "swing|swing_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "jackscrew",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.024212,
+      "secs": 36.68,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.5,
+        "sweep_max_interference_mm3": {
+          "lift|lift_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "double_hinge",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01609,
+      "secs": 20.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0,
+          "c2|c2_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "v_slider",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.039568,
+      "secs": 60.43,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "c1|c1_c": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "snap_lid",
+      "ok": true,
+      "detail": "ok (rest 0.000 mm^3, sweep 0.000 mm^3)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.040746,
+      "secs": 70.08,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "max_interference_mm3": 0.0,
+        "min_clearance_mm": 0.0,
+        "sweep_max_interference_mm3": {
+          "snap|snap_c": 0.0
+        }
+      }
+    }
+  ]
+}
