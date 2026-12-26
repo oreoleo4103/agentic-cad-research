@@ -311,7 +311,7 @@ TASKS = [
   },
   {
     "id": "slotted_angle",
-    "prompt": "An angle (L in plan) 6 mm thick, footprint 50 x 50 (legs 50 x 8 each sharing the corner), with a through-slot 20 x 8 in the horizontal leg (x 20..40, through y 0..8).",
+    "prompt": "An angle (L in plan) 6 mm thick, footprint 50 x 50 (legs 50 x 12 each sharing the corner at the origin), with a blind slot 20 x 8 in the horizontal leg (x 20..40, y 2..10, through the 6 mm thickness).",
     "dims": {
       "bbox": [
         50.0,
@@ -320,7 +320,7 @@ TASKS = [
       ]
     },
     "solids": 1,
-    "volume_mm3": 3936.0
+    "volume_mm3": 5376.0
   },
   {
     "id": "grid_plate",
@@ -363,7 +363,7 @@ TASKS = [
   },
   {
     "id": "corner_bracket",
-    "prompt": "A 3D corner bracket from three 5 mm plates meeting at the origin corner: base 30 x 30 x 5 (z 0..5), back wall 30 x 5 x 25 at y 0..5 (z 5..30), side wall 5 x 5 x 25 at x 0..5 (z 5..30).",
+    "prompt": "A 3D corner bracket from three 5 mm plates meeting at the origin corner, all sharing the corner edge: base 30 x 30 x 5 (z 0..5); back wall 30 x 5 x 25 (x 0..30, y 0..5, z 5..30); side wall 5 x 25 x 25 (x 0..5, y 5..30, z 5..30), touching the back wall at y=5.",
     "dims": {
       "bbox": [
         30.0,
@@ -372,7 +372,7 @@ TASKS = [
       ]
     },
     "solids": 1,
-    "volume_mm3": 8875.0
+    "volume_mm3": 11375.0
   },
   {
     "id": "ribbed_plate",

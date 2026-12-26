@@ -204,3 +204,6 @@
 {"ts": 1798230740.2, "approach": "sweep-consensus-v7", "benchmark": "single_parts_l3", "task_id": "chamfer_cone_base", "ok": false, "cost_usd": 0.192468}
 {"ts": 1798230740.9, "approach": "sweep-consensus-v7", "benchmark": "assemblies_hard", "task_id": "v_slider", "ok": true, "cost_usd": 0.1359}
 {"ts": 1798230913.9, "approach": "sweep-consensus-v7", "benchmark": "assemblies_hard", "task_id": "snap_lid", "ok": true, "cost_usd": 0.114438}
+{"ts": 1798283702.4, "approach": "decompose-v8", "benchmark": "assemblies_hard", "task_id": "v_slider", "ok": true, "cost_usd": 0.050212}
+{"ts": 1798283747.7, "approach": "decompose-v8", "benchmark": "assemblies_hard", "task_id": "snap_lid", "ok": true, "cost_usd": 0.030306}
+{"ts": 1798283941.3, "approach": "baseline-direct", "benchmark": "single_parts", "task_id": "box_plate", "ok": true, "cost_usd": 0.001102}

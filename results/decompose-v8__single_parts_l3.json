@@ -1,0 +1,200 @@
+{
+  "approach": "decompose-v8",
+  "benchmark": "single_parts_l3",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 10,
+  "total_cost_usd": 0.305488,
+  "summary": {
+    "n": 10,
+    "passed": 9,
+    "pass_rate": 0.9,
+    "exec_ok": 9,
+    "total_cost_usd": 0.3055,
+    "cost_per_task_usd": 0.0305
+  },
+  "rows": [
+    {
+      "task_id": "fillet_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003454,
+      "secs": 6.0,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19138.195
+      }
+    },
+    {
+      "task_id": "chamfer_plate",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007702,
+      "secs": 12.15,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14690.667
+      }
+    },
+    {
+      "task_id": "fillet_boss",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01422,
+      "secs": 20.85,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0000001,
+          40.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 17229.643
+      }
+    },
+    {
+      "task_id": "chamfer_nozzle",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.010452,
+      "secs": 13.62,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          25.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 16287.109
+      }
+    },
+    {
+      "task_id": "fillet_pocket",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009942,
+      "secs": 13.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38499.941
+      }
+    },
+    {
+      "task_id": "fillet_cyl",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003072,
+      "secs": 5.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          36.0000001,
+          36.0,
+          14.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14103.277
+      }
+    },
+    {
+      "task_id": "chamfer_all_top",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003522,
+      "secs": 5.68,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.00000000000001,
+          40.00000000000001,
+          12.000000000000009
+        ],
+        "solids": 1,
+        "volume_mm3": 19024.5
+      }
+    },
+    {
+      "task_id": "fillet_channel",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-pipeline/app/server/.venv/lib/python3.12/site-packages/build123d/topology/three_d.py\", line 441, in fillet\n    new_s",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.24435,
+      "secs": 402.67,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-pipeline/app/server/.venv/lib/python3.12/site-packages/build123d/topology/three_d.py\", line 441, in fillet\n    new_shape = self._make_3d_result(fillet_builder.Shape())\n                                     ^^^^^^^^^^^^^^^^^^^^^^\nOCP.OCP.StdFail.StdFail_NotDone: BRep_API: command not done\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/leo/Docu",
+      "report": {}
+    },
+    {
+      "task_id": "chamfer_cone_base",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00528,
+      "secs": 9.91,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          34.48546861711798,
+          34.48546861711798,
+          22.000000000000004
+        ],
+        "solids": 1,
+        "volume_mm3": 12864.078
+      }
+    },
+    {
+      "task_id": "chamfer_standoff",
+      "ok": true,
+      "detail": "ok",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003494,
+      "secs": 5.83,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.000000000000004,
+          17.320508075688778,
+          15.000000000000002
+        ],
+        "solids": 1,
+        "volume_mm3": 3868.269
+      }
+    }
+  ]
+}
