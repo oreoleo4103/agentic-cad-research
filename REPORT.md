@@ -217,7 +217,33 @@ pulley, bearing_block, dovetail_block, slotted_angle, corner_bracket — real he
    and Text2CAD-Bench L1 frontier validity 72-87% — L3 9/10 strict vs public L3 IR
    4-35% (i.e. our L3 pass rate is far above public L3 success).
 
+## Wave 8/9: decompose-v8 (profile-prism architecture) + spec fixes
+
+decompose-v8 (prism_x/y/z profile ops, intersect/cut): single_parts 24/29, l3 9/10,
+assemblies_hard **16/16**. Wave 9 fixed 3 ambiguous part specs (slotted_angle split
+into 2 solids, corner_bracket overlap double-count, pulley groove wording) and re-ran:
+
+| approach | single_parts (29, fixed specs) |
+|---|---|
+| repair-compile-v5 | **26/29** |
+| decompose-v8 | 25/29 |
+| baseline-direct | 25/29 |
+
+Remaining hard parts for everyone: pulley (groove still misread), bearing_block
+(saddle needs a rotated cutter), dovetail_block (tapered prism) — genuine model
+capability headroom, not spec bugs.
+
+## Updated master leaderboard
+
+| approach | single_parts (29) | l3 (10) | assemblies_hard (16) |
+|---|---|---|---|
+| repair-compile-v5 | **26/29** | **9/10** | 15/16 |
+| decompose-v8 | 25/29 | 9/10 | **16/16** |
+| minimal-vocab-v6 | 24/29 | 3/10 | 16/16 |
+| baseline-direct | 25/29 | 5/10 | 1/16 |
+
 ## Next experiments (queued)
-- Hard-part focus: dovetail/slot/corner/pulley/bearing_block fail everywhere.
-- Clearance-margin metric on assemblies (not just <1 mm³ interference).
+- bearing_block/dovetail/pulley: sketch-first planner (explicit per-view profiles).
+- Clearance-margin metric (min pairwise gap at rest) now reported by the harness
+  (`min_clearance_mm` in assembly reports) — wire it into assemblies_hard summarize.
 - Merge winner (repair-compile-v5 arch) into the main pipeline (see below).
