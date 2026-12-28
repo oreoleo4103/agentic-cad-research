@@ -1,0 +1,77 @@
+{
+  "approach": "repair-compile-v5",
+  "benchmark": "cadtestbench_abstract",
+  "offline": true,
+  "model": "mistral-large-4",
+  "n_tasks": 2,
+  "total_cost_usd": 0.0,
+  "summary": {
+    "n": 2,
+    "passed": 2,
+    "pass_rate": 1.0,
+    "exec_ok": 2,
+    "total_cost_usd": 0.0,
+    "total_secs": 14.9,
+    "cost_per_task_usd": 0.0,
+    "cd_mean_x1e3": 18.0554,
+    "cd_median_x1e3": 18.0554,
+    "cd_min_x1e3": 6.3917,
+    "cd_max_x1e3": 29.719,
+    "cd_n": 2,
+    "cd_coverage": 1.0
+  },
+  "rows": [
+    {
+      "task_id": "00001817",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4",
+      "cost_usd": 0.0,
+      "secs": 7.54,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          1.203,
+          0.559,
+          0.77
+        ],
+        "solids": 1,
+        "volume_mm3": 0.518
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.029718995639820646,
+        "cd_x1e3": 29.719,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001977",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4",
+      "cost_usd": 0.0,
+      "secs": 7.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          0.75,
+          0.203,
+          0.22
+        ],
+        "solids": 1,
+        "volume_mm3": 0.033
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006391745724972644,
+        "cd_x1e3": 6.3917,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    }
+  ]
+}

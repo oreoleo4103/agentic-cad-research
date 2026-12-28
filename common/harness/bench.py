@@ -117,6 +117,20 @@ def main() -> int:
     artifacts.mkdir(parents=True, exist_ok=True)
     results_dir.mkdir(exist_ok=True)
 
+    # What the approach may see: never the ground truth (dims/volume/tolerances/GT files),
+    # only id + prompt (+ part names for assemblies).
+    SECRET_KEYS = {"dims", "solids", "volume_mm3", "tol", "rest_interference_max_mm3",
+                   "sweep_interference_max_mm3", "mates", "ref_stl", "gt_bbox", "cadtests"}
+
+    def task_view(task: dict) -> dict:
+        v = {k: val for k, val in task.items() if k not in SECRET_KEYS}
+        if "parts" in v:
+            v["parts"] = [{"name": p["name"]} for p in task["parts"]]
+        if "joints" in v:
+            v["joints"] = [{"type": j["type"], "parent": j["parent"], "child": j["child"]}
+                           for j in task["joints"]]
+        return v
+
     rows = []
     total_cost = 0.0
     for task in tasks:
@@ -128,10 +142,10 @@ def main() -> int:
                 gen = getattr(approach, "canned_generate", None) or canned_generate
                 code = gen(task)
             elif hasattr(approach, "run_task"):
-                code, cost, model = approach.run_task(task, llm)
+                code, cost, model = approach.run_task(task_view(task), llm)
             else:
                 c0 = getattr(llm, "last_cost", 0.0) if llm else 0.0
-                code = approach.generate(task, llm)
+                code = approach.generate(task_view(task), llm)
                 cost = (getattr(llm, "last_cost", 0.0) - c0) if llm else 0.0
         except Exception as e:
             rows.append({"task_id": task["id"], "ok": False, "error": f"approach failed: {e}"})
@@ -142,7 +156,18 @@ def main() -> int:
             ok, detail = bench.verify(task, report)
         except Exception as e:
             ok, detail = False, f"verifier error: {e}"
-        rows.append({
+        extra = {}
+        fn = getattr(bench, "extra_metrics", None)
+        if fn is not None:
+            try:
+                extra = fn(task, report, code)
+            except Exception as e:
+                extra = {"metrics_error": str(e)}
+            stl = extra.pop("stl", None) if isinstance(extra, dict) else None
+            if stl and Path(stl).exists():
+                import shutil
+                shutil.copy(stl, artifacts / f"{task['id']}.stl")
+        row = {
             "task_id": task["id"], "ok": bool(ok), "detail": detail,
             "model": model, "cost_usd": round(cost, 6),
             "secs": round(time.time() - t0, 2),
@@ -151,7 +176,12 @@ def main() -> int:
             "report": {k: report[k] for k in ("dims", "solids", "volume_mm3", "max_interference_mm3",
                                               "min_clearance_mm", "sweep_max_interference_mm3")
                        if k in report},
-        })
+        }
+        if "partition" in task:
+            row["partition"] = task["partition"]
+        if extra:
+            row["metrics"] = extra
+        rows.append(row)
         total_cost += cost
         print(f"[{args.approach}/{args.benchmark}] {task['id']}: "
               f"{'PASS' if ok else 'FAIL'} ({rows[-1]['secs']}s, ${cost:.4f}) "
@@ -162,6 +192,12 @@ def main() -> int:
                                 "cost_usd": round(cost, 6)}) + "\n")
 
     summary = bench.summarize(rows)
+    agg = getattr(bench, "aggregate_extra", None)
+    if agg is not None:
+        try:
+            summary.update(agg(rows))
+        except Exception as e:
+            summary["aggregate_error"] = str(e)
     out = {
         "approach": args.approach, "benchmark": args.benchmark, "offline": args.offline,
         "model": getattr(approach, "MODEL", "canned"),

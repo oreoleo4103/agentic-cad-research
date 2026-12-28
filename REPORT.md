@@ -256,3 +256,32 @@ dims), dovetail_block (trapezoid prism not emitted), plus angle_bracket/wedge fo
 ## Next experiments (queued)
 - dovetail/pulley: give the planner the exact profile point lists to verify against.
 - Merge winner (repair-compile-v5 arch) into the main pipeline (see below).
+
+## External comparability: CD on CADTestBench (parts)
+
+Metric adopted: **CD (Chamfer distance) in the Text2CAD-Bench protocol** (arXiv
+2605.18430 §3.3/A): 8192 surface points/mesh (seed 0), P95 robust-frame unit-bbox
+normalization, 24 cube-rotation canonical alignment on 600 probes, squared-L2 both
+directions, reported x10^3. IR/IoU intentionally not reported. Implementation:
+`common/harness/cd_child.py` (venv child, also exports generated STL) +
+`common/metrics/cd.py`. Sanity: self-CD ~0.2 x10^3; canned box vs GT ~10-30 x10^3
+(paper leaderboard band is ~64-250 x10^3 for frontier models).
+
+Dataset: **CADTestBench** (HF `dimitrismallis/CADTestBench`, v1.2=main; 200 samples per
+abstract/detailed split, sourced from CADPrompt). Reference geometry = CADPrompt's
+public `Ground_Truth.stl` per sample (Kamel773/CAD_Code_Generation). Fetched by
+`python tools/fetch_cadtestbench.py` -> `data/cadtestbench/` (gitignored).
+Note: Text2CAD-Bench's own GT STEP files are NOT public, so CD cannot be computed on
+Text2CAD-Bench itself; CADTestBench (CADPrompt GT) is the public-GT parts benchmark.
+
+Benchmarks: `cadtestbench_abstract` / `cadtestbench_detailed` (subset CTB_N=50 default,
+seed CTB_SEED). Run:
+`python common/harness/bench.py <approach> cadtestbench_abstract [--n N] [--offline]`.
+Rows gain `metrics.cd_x1e3`; summary gains `cd_mean/median/min/max_x1e3`, `cd_coverage`.
+Local strict benchmarks unchanged.
+
+Browser viewer (their viewer, cadtestbench-viewer.vercel.app): after a run,
+`python tools/export_viewer.py results/<approach>__cadtestbench_<split>.json --label X`
+writes `eval/<ts>_<label>_<split>/` (config.json, evaluation_summary.json,
+samples/<id>/{summary.json, generated.stl}) — drag that folder into the viewer to
+inspect difficult/failing parts in 3D.

@@ -1,3 +1,5 @@
 results/artifacts/
 results/logs/
 __pycache__/
+data/
+eval/
