@@ -253,6 +253,37 @@ bearing_block now passes (cyl_y saddle cut). Still failing everywhere: pulley (g
 dims), dovetail_block (trapezoid prism not emitted), plus angle_bracket/wedge for v10
 (regressions from the sketch-first prompt shift). Assemblies saturated at 16/16.
 
+## External benchmark: CADTestBench with Text2CAD CD-only metric
+
+From the other session (found via chat search): `benchmarks/cadtestbench_{abstract,detailed}.py`
+on HF `dimitrismallis/CADTestBench` (200 tasks, subset 50 seeded, `CTB_N`), ground truth =
+public CADPrompt `Ground_Truth.stl` per id. Metric = **CD only** (Chamfer distance,
+Text2CAD-Bench protocol: 8192 surface samples, unit-bbox normalization, 24-rotation
+canonical alignment, squared-L2 both directions, reported ×10³; IR/IoU not reported).
+Prompts reworded CADQuery→build123d; GT stripped from the approach task view.
+
+Current best (repair-compile-v5) vs baseline, live Mistral runs:
+
+| approach | split | exec | CD mean ×10³ | CD median ×10³ | CD max ×10³ | coverage | cost |
+|---|---|---|---|---|---|---|---|
+| repair-compile-v5 | abstract | 50/50 | **20.70** | **9.02** | 109.98 | 1.00 | $0.91 |
+| repair-compile-v5 | detailed | 47/50 | **6.04** | **0.47** | 78.49 | 0.94 | $1.31 |
+| baseline-direct | abstract | 45/50 | 17.10 | 10.00 | 89.88 | 0.88 | $1.50 |
+| baseline-direct | detailed | (rerun) | | | | | |
+
+Text2CAD-Bench paper frontier band for reference: CD ≈ 64–250 ×10³ (e.g. GPT-5.2 63.97).
+Our CD is far lower — but CADTestBench tasks (CADPrompt-derived) are mostly simple
+extrusions, easier than Text2CAD-Bench L1–L3, so treat as "strong on an easy public
+set", not a head-to-head SOTA win. Detailed prompts score much better than abstract
+(6.04 vs 20.70 mean) — spec richness helps. Viewer exports for browsing failures:
+`eval/20261228_173850_repair-compile-v5_{abstract,detailed}/` → drag into
+https://cadtestbench-viewer.vercel.app/.
+
+Integrity note: the GT-stripping (`task_view`) in bench.py had been lost when bench.py
+was reverted in the other session; restored and extended (`ref_stl`, `cadtests` now
+stripped too). Verified no approach ever read GT fields (only `prompt`/`parts`), so
+earlier waves are unaffected.
+
 ## Next experiments (queued)
 - dovetail/pulley: give the planner the exact profile point lists to verify against.
 - Merge winner (repair-compile-v5 arch) into the main pipeline (see below).
