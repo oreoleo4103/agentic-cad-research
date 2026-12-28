@@ -1,0 +1,1182 @@
+{
+  "approach": "sketch-first-v10",
+  "benchmark": "cadtestbench_abstract",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 50,
+  "total_cost_usd": 1.799134,
+  "summary": {
+    "n": 50,
+    "passed": 39,
+    "pass_rate": 0.78,
+    "exec_ok": 39,
+    "total_cost_usd": 1.7991,
+    "total_secs": 3239.8,
+    "cost_per_task_usd": 0.036,
+    "cd_mean_x1e3": 17.4957,
+    "cd_median_x1e3": 6.5971,
+    "cd_min_x1e3": 0.3102,
+    "cd_max_x1e3": 88.144,
+    "cd_n": 38,
+    "cd_coverage": 0.76
+  },
+  "rows": [
+    {
+      "task_id": "00001817",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008848,
+      "secs": 24.13,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          1200.0,
+          800.0,
+          740.0
+        ],
+        "solids": 1,
+        "volume_mm3": 48480000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005754485622244513,
+        "cd_x1e3": 5.7545,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001977",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.12515,
+      "secs": 166.63,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00002298",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005638,
+      "secs": 15.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001426661339740585,
+        "cd_x1e3": 1.4267,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00003247",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.002566,
+      "secs": 11.91,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          200.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 160000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0283909211015258,
+        "cd_x1e3": 28.3909,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00005161",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007724,
+      "secs": 21.25,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          80.0,
+          70.0
+        ],
+        "solids": 1,
+        "volume_mm3": 252898.209
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.08814396722560502,
+        "cd_x1e3": 88.144,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00006136",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.156354,
+      "secs": 235.03,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00006578",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005258,
+      "secs": 17.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 46391.505
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0009370646985191428,
+        "cd_x1e3": 0.9371,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00008835",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.096936,
+      "secs": 142.76,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00009044",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.011016,
+      "secs": 23.74,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          80.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19993.096
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01455052755492837,
+        "cd_x1e3": 14.5505,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009529",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.011848,
+      "secs": 29.78,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          90.0,
+          20.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00575348333484779,
+        "cd_x1e3": 5.7535,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009843",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.033694,
+      "secs": 63.09,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "solids": 0,
+        "volume_mm3": 0.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null,
+        "cd_ok": false,
+        "cd_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/cd_child.py\", line 111, in main\n    export_stl(shape, out_stl)\n  File \"/home/leo/Documents/p"
+      }
+    },
+    {
+      "task_id": "00009998",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009586,
+      "secs": 26.96,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          150.0,
+          30.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 51283.185
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.05654188489982296,
+        "cd_x1e3": 56.5419,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00019066",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007572,
+      "secs": 24.53,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          20.0,
+          92.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1560.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.04478281417094793,
+        "cd_x1e3": 44.7828,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00031303",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.013536,
+      "secs": 31.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          60.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11043.418
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00163874741433815,
+        "cd_x1e3": 1.6387,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00037135",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.11533,
+      "secs": 185.63,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00037161",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00361,
+      "secs": 14.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7960.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004770533071100281,
+        "cd_x1e3": 4.7705,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00037494",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "00039012",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.017594,
+      "secs": 38.05,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          32.0,
+          32.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5504.07
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.06950357359394634,
+        "cd_x1e3": 69.5036,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039227",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003866,
+      "secs": 14.12,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 32899.112
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.008855343211324387,
+        "cd_x1e3": 8.8553,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039681",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.018002,
+      "secs": 39.68,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          32.0,
+          32.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19100.883
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.024024464451914765,
+        "cd_x1e3": 24.0245,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520321",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03785,
+      "secs": 70.45,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          20.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16785.398
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0022474085686419037,
+        "cd_x1e3": 2.2474,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520453",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00493,
+      "secs": 18.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          160.0,
+          40.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 25600.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0047607590181843774,
+        "cd_x1e3": 4.7608,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521895",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008,
+      "secs": 19.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 56858.407
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.05339755832237787,
+        "cd_x1e3": 53.3976,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670231",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02554,
+      "secs": 45.79,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 56858.407
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.026512018007307965,
+        "cd_x1e3": 26.512,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670259",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00406,
+      "secs": 15.04,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          200.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 52800.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0007646676525769388,
+        "cd_x1e3": 0.7647,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670466",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01127,
+      "secs": 27.54,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          143.1806,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7159.03
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0013342095432481082,
+        "cd_x1e3": 1.3342,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670817",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.013342,
+      "secs": 26.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4712.389
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0011533841424911742,
+        "cd_x1e3": 1.1534,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00671873",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.115586,
+      "secs": 165.85,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00672272",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.031738,
+      "secs": 64.98,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          170.0,
+          20.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19600.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0003101896840498665,
+        "cd_x1e3": 0.3102,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00675952",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.113374,
+      "secs": 169.23,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00680715",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00694,
+      "secs": 21.63,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          6.000000000000006,
+          24.0,
+          24.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1709.026
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.023256896129153458,
+        "cd_x1e3": 23.2569,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681463",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00487,
+      "secs": 18.25,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          50.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 39785.398
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.007172210100069077,
+        "cd_x1e3": 7.1722,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681760",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.044204,
+      "secs": 89.04,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          120.0,
+          80.0
+        ],
+        "solids": 1,
+        "volume_mm3": 864000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.027830056029690044,
+        "cd_x1e3": 27.8301,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00685823",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009604,
+      "secs": 28.89,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0000000000003,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14869.027
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.019258215887633576,
+        "cd_x1e3": 19.2582,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00851553",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.0314,
+      "secs": 65.32,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          600.0,
+          100.0,
+          340.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3130535.3
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.024089720175246278,
+        "cd_x1e3": 24.0897,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00852000",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01398,
+      "secs": 31.79,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          18.0
+        ],
+        "solids": 1,
+        "volume_mm3": 10333.097
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0026355828344661555,
+        "cd_x1e3": 2.6356,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00982481",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008296,
+      "secs": 21.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          32.0,
+          32.0,
+          50.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19628.671
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.040354291967489735,
+        "cd_x1e3": 40.3543,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00984234",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "00986712",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "00986814",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.010592,
+      "secs": 25.15,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12502.655
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0007938576222566941,
+        "cd_x1e3": 0.7939,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00995733",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.169734,
+      "secs": 286.4,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00996001",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.10246,
+      "secs": 190.47,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          80.0
+        ],
+        "solids": 1,
+        "volume_mm3": 227214.602
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03477145850184947,
+        "cd_x1e3": 34.7715,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996368",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02548,
+      "secs": 56.65,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          90.0,
+          55.98076211353316,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38691.343
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.011629953301232027,
+        "cd_x1e3": 11.63,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997040",
+      "ok": false,
+      "detail": "execution failed: Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_ass",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.160598,
+      "secs": 275.38,
+      "exec_ok": false,
+      "exec_error": "Traceback (most recent call last):\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 179, in main\n    report = run_part(path) if mode == \"part\" else run_assembly(path)\n             ^^^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 72, in run_part\n    bb = _bbox(shape)\n         ^^^^^^^^^^^^\n  File \"/home/leo/Documents/projects/agentic-cad-research/common/harness/exec_child.py\", line 48, in _bbox",
+      "report": {},
+      "partition": "abstract",
+      "metrics": {
+        "cd": null,
+        "cd_x1e3": null
+      }
+    },
+    {
+      "task_id": "00997229",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.017026,
+      "secs": 42.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          118.0,
+          30.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 18106.986
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0028805004698476636,
+        "cd_x1e3": 2.8805,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997373",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01145,
+      "secs": 29.17,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15575.885
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006021981675685638,
+        "cd_x1e3": 6.022,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997536",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00773,
+      "secs": 22.5,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 62248.076
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.012272000621283662,
+        "cd_x1e3": 12.272,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997616",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.042832,
+      "secs": 80.95,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          70.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 21750.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0017132442373399479,
+        "cd_x1e3": 1.7132,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998012",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01337,
+      "secs": 31.51,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          80.0,
+          55.0
+        ],
+        "solids": 1,
+        "volume_mm3": 415500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0032728762105321395,
+        "cd_x1e3": 3.2729,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998088",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.09875,
+      "secs": 172.24,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          30.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11523.431
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0013301004254408727,
+        "cd_x1e3": 1.3301,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    }
+  ]
+}

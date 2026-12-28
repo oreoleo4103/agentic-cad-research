@@ -269,7 +269,20 @@ Current best (repair-compile-v5) vs baseline, live Mistral runs:
 | repair-compile-v5 | abstract | 50/50 | **20.70** | **9.02** | 109.98 | 1.00 | $0.91 |
 | repair-compile-v5 | detailed | 47/50 | **6.04** | **0.47** | 78.49 | 0.94 | $1.31 |
 | baseline-direct | abstract | 45/50 | 17.10 | 10.00 | 89.88 | 0.88 | $1.50 |
-| baseline-direct | detailed | (rerun) | | | | | |
+| baseline-direct | detailed | 40/50 | 6.42 | 0.48 | 79.78 | 0.80 | $1.69 |
+| decompose-v8 | abstract | 45/50 | 18.19 | 8.81 | 105.89 | 0.86 | $1.36 |
+| sketch-first-v10 | abstract | 39/50 | 17.50 | 6.60 | 88.14 | 0.76 | $1.80 |
+
+Full 200-task runs of repair-compile-v5 on both splits are in progress (logs
+`results/logs/v5__ctb_*_200.log`).
+
+**CD-metric findings:** on these CADPrompt-derived (mostly simple extrusion) tasks the
+architectures barely differ in CD (17–21 mean abstract) — the differentiator is exec
+coverage (v5 50/50 vs baseline 45/50 abstract, 47/50 vs 40/50 detailed). Detailed
+prompts roughly halve CD vs abstract for every approach. merge-v11 (planner+critic) is
+a **negative result** on local parts: 23/29 vs v5's 26/29 — the critique pass added
+regressions (angle_bracket, boss_plate, grid_plate, ribbed_plate) without fixing
+pulley/dovetail.
 
 Text2CAD-Bench paper frontier band for reference: CD ≈ 64–250 ×10³ (e.g. GPT-5.2 63.97).
 Our CD is far lower — but CADTestBench tasks (CADPrompt-derived) are mostly simple
