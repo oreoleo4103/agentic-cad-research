@@ -273,8 +273,16 @@ Current best (repair-compile-v5) vs baseline, live Mistral runs:
 | decompose-v8 | abstract | 45/50 | 18.19 | 8.81 | 105.89 | 0.86 | $1.36 |
 | sketch-first-v10 | abstract | 39/50 | 17.50 | 6.60 | 88.14 | 0.76 | $1.80 |
 
-Full 200-task runs of repair-compile-v5 on both splits are in progress (logs
-`results/logs/v5__ctb_*_200.log`).
+Full 200-task run of repair-compile-v5:
+
+| split | n | exec | CD mean ×10³ | CD median ×10³ | coverage |
+|---|---|---|---|---|---|
+| abstract (full 200) | 200 | 199/200 | **18.04** | 9.99 | 0.995 |
+| detailed (full 200) | 200 | (running) | | | |
+
+Worst-CD case rendered (task 00680715, "create a ring and extrude it along the
+x-axis", CD 109.98×10³): terse prompts produce geometry mismatch — see chat image and
+`eval/20261228_173850_repair-compile-v5_abstract/` for the 3D viewer export.
 
 **CD-metric findings:** on these CADPrompt-derived (mostly simple extrusion) tasks the
 architectures barely differ in CD (17–21 mean abstract) — the differentiator is exec

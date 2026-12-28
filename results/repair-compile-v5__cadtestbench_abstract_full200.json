@@ -1,0 +1,5204 @@
+{
+  "approach": "repair-compile-v5",
+  "benchmark": "cadtestbench_abstract",
+  "offline": false,
+  "model": "mistral-large-4",
+  "n_tasks": 200,
+  "total_cost_usd": 4.10888,
+  "summary": {
+    "n": 200,
+    "passed": 199,
+    "pass_rate": 0.995,
+    "exec_ok": 199,
+    "total_cost_usd": 4.1089,
+    "total_secs": 8459.0,
+    "cost_per_task_usd": 0.0205,
+    "cd_mean_x1e3": 18.0405,
+    "cd_median_x1e3": 9.9945,
+    "cd_min_x1e3": 0.0276,
+    "cd_max_x1e3": 145.7619,
+    "cd_n": 199,
+    "cd_coverage": 0.995
+  },
+  "rows": [
+    {
+      "task_id": "00000007",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009578,
+      "secs": 23.34,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1570.796
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004641669114754622,
+        "cd_x1e3": 4.6417,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00000633",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01542,
+      "secs": 30.06,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          30.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 7107.301
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.012444980297464707,
+        "cd_x1e3": 12.445,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00000960",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.019856,
+      "secs": 34.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          30.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 36000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03760717909606394,
+        "cd_x1e3": 37.6072,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001411",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003774,
+      "secs": 15.05,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          500.0
+        ],
+        "solids": 1,
+        "volume_mm3": 157079.633
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00025505859603681453,
+        "cd_x1e3": 0.2551,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001490",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005654,
+      "secs": 18.25,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          80.0,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 74644.241
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005925668450481652,
+        "cd_x1e3": 5.9257,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001615",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.070754,
+      "secs": 97.54,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12370.021
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005291256273694332,
+        "cd_x1e3": 5.2913,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001817",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02682,
+      "secs": 48.01,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          1200.0,
+          800.0,
+          800.0
+        ],
+        "solids": 1,
+        "volume_mm3": 57856000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004162155509456935,
+        "cd_x1e3": 4.1622,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00001977",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008542,
+      "secs": 21.86,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          25.9808,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2338.272
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.04791507796491602,
+        "cd_x1e3": 47.9151,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00002221",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.039004,
+      "secs": 83.06,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          65.0,
+          65.0
+        ],
+        "solids": 2,
+        "volume_mm3": 60000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.14576188434496407,
+        "cd_x1e3": 145.7619,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00002298",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.025434,
+      "secs": 48.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          3.0
+        ],
+        "solids": 1,
+        "volume_mm3": 17520.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0030391480785276004,
+        "cd_x1e3": 3.0391,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00003219",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005032,
+      "secs": 18.2,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          150.0
+        ],
+        "solids": 1,
+        "volume_mm3": 47123.89
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0363270854577964,
+        "cd_x1e3": 36.3271,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00003247",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006372,
+      "secs": 20.2,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          30.0,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 54000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.02149120866847213,
+        "cd_x1e3": 21.4912,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00003558",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004512,
+      "secs": 16.77,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          20.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.020074790731047655,
+        "cd_x1e3": 20.0748,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00003763",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01547,
+      "secs": 38.14,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          100.0
+        ],
+        "solids": 1,
+        "volume_mm3": 114353.973
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0032592707281687127,
+        "cd_x1e3": 3.2593,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00003801",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01045,
+      "secs": 25.68,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9424.778
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.012058410053333822,
+        "cd_x1e3": 12.0584,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00004154",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009384,
+      "secs": 27.3,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14785.398
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.003692810036632851,
+        "cd_x1e3": 3.6928,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00004495",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009796,
+      "secs": 23.57,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16493.361
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004793297819792927,
+        "cd_x1e3": 4.7933,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00004596",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006626,
+      "secs": 21.98,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          100.0
+        ],
+        "solids": 1,
+        "volume_mm3": 30159.289
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01586983626817466,
+        "cd_x1e3": 15.8698,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00004935",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00472,
+      "secs": 18.02,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 135088.484
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004769797225136261,
+        "cd_x1e3": 4.7698,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00005161",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.025378,
+      "secs": 56.79,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          70.0
+        ],
+        "solids": 1,
+        "volume_mm3": 162734.499
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.045366944994368955,
+        "cd_x1e3": 45.3669,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00005358",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01451,
+      "secs": 34.02,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1005.31
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.021629801412776276,
+        "cd_x1e3": 21.6298,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00005721",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005038,
+      "secs": 18.9,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          12.0,
+          4.0,
+          2.0
+        ],
+        "solids": 1,
+        "volume_mm3": 48.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00995153420017535,
+        "cd_x1e3": 9.9515,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00006013",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01594,
+      "secs": 33.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          400.0,
+          200.0,
+          1.0
+        ],
+        "solids": 1,
+        "volume_mm3": 80000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0003197963702520967,
+        "cd_x1e3": 0.3198,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00006136",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012414,
+      "secs": 29.34,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          10.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 250.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.05176189857419264,
+        "cd_x1e3": 51.7619,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00006578",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005284,
+      "secs": 18.69,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28121.416
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001029962436141472,
+        "cd_x1e3": 1.03,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00006863",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01922,
+      "secs": 37.61,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          50.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 100000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03595684705799175,
+        "cd_x1e3": 35.9568,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00006892",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03896,
+      "secs": 68.48,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          10.0,
+          100.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26073.009
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005823571149927082,
+        "cd_x1e3": 5.8236,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00007258",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00245,
+      "secs": 14.34,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          12.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 86400.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006614034006026366,
+        "cd_x1e3": 6.614,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00007362",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.002986,
+      "secs": 14.61,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          200.0,
+          60.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 120000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004527027257930387,
+        "cd_x1e3": 4.527,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00008138",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004986,
+      "secs": 18.52,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          200.0
+        ],
+        "solids": 1,
+        "volume_mm3": 188495.559
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0017867828537068997,
+        "cd_x1e3": 1.7868,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00008315",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003594,
+      "secs": 16.71,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          500.0,
+          2.0,
+          250.0
+        ],
+        "solids": 1,
+        "volume_mm3": 250000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01345832482696336,
+        "cd_x1e3": 13.4583,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00008597",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.020208,
+      "secs": 38.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          10.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.04270145501005851,
+        "cd_x1e3": 42.7015,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00008835",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004718,
+      "secs": 16.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          100.0
+        ],
+        "solids": 1,
+        "volume_mm3": 40000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.013356058919092464,
+        "cd_x1e3": 13.3561,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009044",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014144,
+      "secs": 31.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          200.0,
+          200.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 313373.867
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.014531260334745208,
+        "cd_x1e3": 14.5313,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009307",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.021044,
+      "secs": 45.84,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          1200.0,
+          600.0,
+          440.0
+        ],
+        "solids": 1,
+        "volume_mm3": 32000000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006528119529744927,
+        "cd_x1e3": 6.5281,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009529",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.021018,
+      "secs": 43.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          88.0,
+          20.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16250.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005624417425625482,
+        "cd_x1e3": 5.6244,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009823",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.011974,
+      "secs": 25.85,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          51.96152422706632,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 23382.686
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.011852544739453665,
+        "cd_x1e3": 11.8525,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009843",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.028734,
+      "secs": 58.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 109000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0054161760877191115,
+        "cd_x1e3": 5.4162,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009863",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003068,
+      "secs": 15.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          80.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 192000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005443490646480971,
+        "cd_x1e3": 5.4435,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00009998",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007794,
+      "secs": 24.56,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          90.0,
+          18.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14317.168
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.055817966398015804,
+        "cd_x1e3": 55.818,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00017291",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.032104,
+      "secs": 66.41,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          40.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 64500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.11533214602031255,
+        "cd_x1e3": 115.3321,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00019015",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00984,
+      "secs": 25.4,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          65.0,
+          60.0,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 29899.334
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009994486922905676,
+        "cd_x1e3": 9.9945,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00019066",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008168,
+      "secs": 25.71,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          20.0,
+          92.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1560.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.04478281417094793,
+        "cd_x1e3": 44.7828,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00031181",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005756,
+      "secs": 20.71,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          20.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.021611320905369488,
+        "cd_x1e3": 21.6113,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00031303",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016052,
+      "secs": 40.23,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          80.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14748.894
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00431170763527844,
+        "cd_x1e3": 4.3117,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00031637",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009058,
+      "secs": 24.17,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 65000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004692919166989684,
+        "cd_x1e3": 4.6929,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00032961",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007862,
+      "secs": 22.47,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          30.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19498.672
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0022883235486223785,
+        "cd_x1e3": 2.2883,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00033093",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.020756,
+      "secs": 40.72,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 23660.708
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001353110247361891,
+        "cd_x1e3": 1.3531,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00033624",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005062,
+      "secs": 17.43,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28196.814
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.010137828690655996,
+        "cd_x1e3": 10.1378,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00034100",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015658,
+      "secs": 36.82,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          100.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 67749.688
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01742560489592318,
+        "cd_x1e3": 17.4256,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00034239",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006648,
+      "secs": 19.74,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 85862.833
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0019385345103612348,
+        "cd_x1e3": 1.9385,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00034243",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00453,
+      "secs": 15.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.000000000000014,
+          60.000000000000014,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 27327.699
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004429796028489155,
+        "cd_x1e3": 4.4298,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00034256",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.046378,
+      "secs": 95.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          72.0,
+          40.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19392.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01841588230465942,
+        "cd_x1e3": 18.4159,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00036518",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.035072,
+      "secs": 71.43,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12566.371
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01397785897200177,
+        "cd_x1e3": 13.9779,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00037135",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.066436,
+      "secs": 108.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          60.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 22000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0315356408710485,
+        "cd_x1e3": 31.5356,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00037161",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.020118,
+      "secs": 42.04,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          3.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4776.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0017554168615648844,
+        "cd_x1e3": 1.7554,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00037276",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.041004,
+      "secs": 84.77,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13300.369
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0071920277822861145,
+        "cd_x1e3": 7.192,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00037494",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01421,
+      "secs": 32.6,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          40.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5760.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.011025925104278812,
+        "cd_x1e3": 11.0259,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00038438",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.027516,
+      "secs": 50.13,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          17.3205,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3464.1
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03416269910908515,
+        "cd_x1e3": 34.1627,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00038614",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00762,
+      "secs": 21.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 36000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.002371487428622667,
+        "cd_x1e3": 2.3715,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039012",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015964,
+      "secs": 37.06,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          85.0
+        ],
+        "solids": 1,
+        "volume_mm3": 46307.076
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.07776527056374827,
+        "cd_x1e3": 77.7653,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039227",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015928,
+      "secs": 36.02,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          50.0
+        ],
+        "solids": 1,
+        "volume_mm3": 93174.77
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.019620828258379665,
+        "cd_x1e3": 19.6208,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039365",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03041,
+      "secs": 50.89,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          12.0,
+          5.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 170.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.014748299640725514,
+        "cd_x1e3": 14.7483,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039681",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014254,
+      "secs": 35.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 44767.695
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.022206360906535237,
+        "cd_x1e3": 22.2064,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00039777",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015692,
+      "secs": 35.13,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          9.2,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 767.9
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.11535194065271863,
+        "cd_x1e3": 115.3519,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00300037",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.023184,
+      "secs": 47.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          86.0,
+          63.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 47680.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.020720084174305535,
+        "cd_x1e3": 20.7201,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520130",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.029492,
+      "secs": 60.42,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          50.0,
+          20.0
+        ],
+        "solids": 3,
+        "volume_mm3": 35000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006732004514891652,
+        "cd_x1e3": 6.732,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520150",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016198,
+      "secs": 34.48,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.06556259661989369,
+        "cd_x1e3": 65.5626,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520321",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.038944,
+      "secs": 57.24,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          32.0,
+          16.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4146.265
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.018683370561227798,
+        "cd_x1e3": 18.6834,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520402",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.020028,
+      "secs": 47.69,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          200.0
+        ],
+        "solids": 1,
+        "volume_mm3": 314159.265
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.010256108987112565,
+        "cd_x1e3": 10.2561,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520453",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005508,
+      "secs": 18.56,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          120.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8640.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.002403416628793652,
+        "cd_x1e3": 2.4034,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520570",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.024524,
+      "secs": 45.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 18000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.014015543812915096,
+        "cd_x1e3": 14.0155,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520638",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.062872,
+      "secs": 94.83,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          8.0,
+          12.0,
+          3.0
+        ],
+        "solids": 1,
+        "volume_mm3": 180.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.008539681561000267,
+        "cd_x1e3": 8.5397,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520671",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016718,
+      "secs": 33.97,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          39.59591794226542,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26695.797
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03300150380430689,
+        "cd_x1e3": 33.0015,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520675",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03547,
+      "secs": 65.74,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 111840.698
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009817193064479212,
+        "cd_x1e3": 9.8172,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520699",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.011822,
+      "secs": 30.36,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          12.0,
+          81.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2980.132
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0007445097804453834,
+        "cd_x1e3": 0.7445,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520726",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012434,
+      "secs": 29.66,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          8.0,
+          8.0,
+          17.142857
+        ],
+        "solids": 1,
+        "volume_mm3": 449.912
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.010522560506116132,
+        "cd_x1e3": 10.5226,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520776",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01101,
+      "secs": 25.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6267.477
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.05717515924706698,
+        "cd_x1e3": 57.1752,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520974",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014908,
+      "secs": 32.39,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          10.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.022369881472759333,
+        "cd_x1e3": 22.3699,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00520976",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01426,
+      "secs": 34.56,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 48000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0033914945598750705,
+        "cd_x1e3": 3.3915,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521000",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006864,
+      "secs": 21.1,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          3.0
+        ],
+        "solids": 1,
+        "volume_mm3": 332.223
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004132130348622468,
+        "cd_x1e3": 4.1321,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521025",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01415,
+      "secs": 32.68,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15750.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004906760508861293,
+        "cd_x1e3": 4.9068,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521217",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.019354,
+      "secs": 38.84,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28274.334
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.043472908339183325,
+        "cd_x1e3": 43.4729,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521230",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.030784,
+      "secs": 66.94,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          12.0,
+          12.0,
+          120.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12412.568
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0020162454822233267,
+        "cd_x1e3": 2.0162,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521437",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.010588,
+      "secs": 29.2,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          10.0,
+          2.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1600.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00024692359348707976,
+        "cd_x1e3": 0.2469,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521895",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00391,
+      "secs": 16.02,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11214.602
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.028991843349540018,
+        "cd_x1e3": 28.9918,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00521969",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.022936,
+      "secs": 43.1,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3922.743
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03323844370312451,
+        "cd_x1e3": 33.2384,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00522355",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.032916,
+      "secs": 65.75,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          60.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 59639.995
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.013839574007255096,
+        "cd_x1e3": 13.8396,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00522404",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.031426,
+      "secs": 55.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          100.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 21000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.012468590544888154,
+        "cd_x1e3": 12.4686,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00522865",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.019432,
+      "secs": 43.05,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          20.0,
+          2.7
+        ],
+        "solids": 1,
+        "volume_mm3": 1425.8
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006072016908670729,
+        "cd_x1e3": 6.072,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00523882",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.029682,
+      "secs": 58.65,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          185.0,
+          32.0,
+          20.0
+        ],
+        "solids": 2,
+        "volume_mm3": 38000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.1040874409429984,
+        "cd_x1e3": 104.0874,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00524912",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.036502,
+      "secs": 74.28,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          50.0
+        ],
+        "solids": 1,
+        "volume_mm3": 42150.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.02185835044101451,
+        "cd_x1e3": 21.8584,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670105",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007158,
+      "secs": 22.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          35.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.022944372792161834,
+        "cd_x1e3": 22.9444,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670106",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005366,
+      "secs": 17.22,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          500.0,
+          500.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1963495.408
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.02685008618299932,
+        "cd_x1e3": 26.8501,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670231",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004824,
+      "secs": 16.25,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 57989.381
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.02641845170724249,
+        "cd_x1e3": 26.4185,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670256",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005946,
+      "secs": 19.29,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          30.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4608.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.050918988168392534,
+        "cd_x1e3": 50.919,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670259",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004758,
+      "secs": 19.82,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          30.0,
+          300.0
+        ],
+        "solids": 1,
+        "volume_mm3": 148800.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0004983072717140676,
+        "cd_x1e3": 0.4983,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670266",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.022938,
+      "secs": 49.28,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          40.0,
+          3.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6963.364
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001842801953146718,
+        "cd_x1e3": 1.8428,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670268",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012312,
+      "secs": 30.57,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          110.0
+        ],
+        "solids": 1,
+        "volume_mm3": 101709.062
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004320952790323454,
+        "cd_x1e3": 4.321,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670274",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.020686,
+      "secs": 33.92,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 56000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006951870601845858,
+        "cd_x1e3": 6.9519,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670279",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.105552,
+      "secs": 159.64,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4712.389
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.08590859529078407,
+        "cd_x1e3": 85.9086,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670334",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.018148,
+      "secs": 35.36,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          50.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 39214.602
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009202073822534936,
+        "cd_x1e3": 9.2021,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670441",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006642,
+      "secs": 20.87,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          50.0,
+          50.0,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 26516.504
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0016508378119182193,
+        "cd_x1e3": 1.6508,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670454",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009362,
+      "secs": 23.76,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          120.0,
+          2.0
+        ],
+        "solids": 1,
+        "volume_mm3": 18998.938
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00032859950118459014,
+        "cd_x1e3": 0.3286,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670457",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.05931,
+      "secs": 116.48,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          230.0,
+          20.0,
+          10.0
+        ],
+        "solids": 2,
+        "volume_mm3": 24500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.008648727043301148,
+        "cd_x1e3": 8.6487,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670466",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.022252,
+      "secs": 41.74,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          100.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0014278291332724207,
+        "cd_x1e3": 1.4278,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670817",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015726,
+      "secs": 31.54,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          3.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1590.431
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0004152020829279307,
+        "cd_x1e3": 0.4152,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00670960",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014846,
+      "secs": 32.52,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          41.697056,
+          36.0,
+          2.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2955.699
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0005923223594563804,
+        "cd_x1e3": 0.5923,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00671873",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012924,
+      "secs": 31.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          90.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 404750.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01690365801003297,
+        "cd_x1e3": 16.9037,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00671898",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.05712,
+      "secs": 106.03,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.5,
+          3.4641,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 85.037
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009276419063129997,
+        "cd_x1e3": 9.2764,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00671938",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007948,
+      "secs": 18.46,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          32.0,
+          20.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 10777.19
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0043539897203882716,
+        "cd_x1e3": 4.354,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672098",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004718,
+      "secs": 14.98,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          30.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3360.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.018215167082069085,
+        "cd_x1e3": 18.2152,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672272",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01932,
+      "secs": 41.73,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          170.0,
+          20.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19600.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0003003857738875131,
+        "cd_x1e3": 0.3004,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672291",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015194,
+      "secs": 29.8,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          100.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 40000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.050367281673191266,
+        "cd_x1e3": 50.3673,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672309",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.011604,
+      "secs": 25.7,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          19.886859966642596,
+          20.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1387.394
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0024924368448943704,
+        "cd_x1e3": 2.4924,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672352",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.033298,
+      "secs": 55.34,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15858.628
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0009128759679293062,
+        "cd_x1e3": 0.9129,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672355",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.046782,
+      "secs": 73.01,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6539.185
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.025754995951145797,
+        "cd_x1e3": 25.755,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672359",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.026726,
+      "secs": 51.31,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          40.0,
+          2.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1200.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0007071961402055576,
+        "cd_x1e3": 0.7072,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00672804",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.038852,
+      "secs": 84.97,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          2.0
+        ],
+        "solids": 1,
+        "volume_mm3": 798.429
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00046650756334284027,
+        "cd_x1e3": 0.4665,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00673733",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012516,
+      "secs": 31.57,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          71.79545454545455,
+          100.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28729.43
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.013782573635780632,
+        "cd_x1e3": 13.7826,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00673788",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.049354,
+      "secs": 74.03,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 50000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.013292590381481485,
+        "cd_x1e3": 13.2926,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00675092",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009578,
+      "secs": 21.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          10.0,
+          1.0
+        ],
+        "solids": 1,
+        "volume_mm3": 50.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001989308633157957,
+        "cd_x1e3": 1.9893,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00675498",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.027822,
+      "secs": 53.13,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          120.0,
+          40.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 132000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.09914546830337798,
+        "cd_x1e3": 99.1455,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00675952",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004722,
+      "secs": 14.89,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          5.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 280.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.046074355829230855,
+        "cd_x1e3": 46.0744,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00676218",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02637,
+      "secs": 42.28,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 82000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001970692097997378,
+        "cd_x1e3": 1.9707,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00680715",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.06375,
+      "secs": 97.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4712.389
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.1099796959054857,
+        "cd_x1e3": 109.9797,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681053",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.025852,
+      "secs": 52.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          178.9949494,
+          102.4264069,
+          5.0
+        ],
+        "solids": 2,
+        "volume_mm3": 48000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03216269284260969,
+        "cd_x1e3": 32.1627,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681399",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.108918,
+      "secs": 168.26,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          38.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28204.956
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004006033252820855,
+        "cd_x1e3": 4.006,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681463",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.017742,
+      "secs": 33.99,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          50.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 39450.619
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.007234782376964309,
+        "cd_x1e3": 7.2348,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681547",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006774,
+      "secs": 18.77,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          30.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4544.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.002442672704935023,
+        "cd_x1e3": 2.4427,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681589",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.032826,
+      "secs": 66.7,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          77.262,
+          71.945,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 22556.172
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01760108101043689,
+        "cd_x1e3": 17.6011,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681754",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.003902,
+      "secs": 15.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          20.0,
+          25.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9178.097
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.014554382140403926,
+        "cd_x1e3": 14.5544,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681760",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.062902,
+      "secs": 119.07,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          110.0,
+          100.0
+        ],
+        "solids": 2,
+        "volume_mm3": 500000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.026351309550052784,
+        "cd_x1e3": 26.3513,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681831",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.0408,
+      "secs": 80.24,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          39.72899011208842,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 12080.063
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0021103880969969057,
+        "cd_x1e3": 2.1104,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00681999",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008842,
+      "secs": 27.99,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          90.0,
+          60.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 45000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.011586112633854031,
+        "cd_x1e3": 11.5861,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00682073",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01908,
+      "secs": 39.16,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          90.0,
+          60.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 90000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03708115004682486,
+        "cd_x1e3": 37.0812,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00682075",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.041274,
+      "secs": 84.65,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          100.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 330000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.035061076350134265,
+        "cd_x1e3": 35.0611,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00684686",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.047278,
+      "secs": 73.84,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          80.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 37500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.023390253271619796,
+        "cd_x1e3": 23.3903,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00684841",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.026376,
+      "secs": 53.52,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          25.980762,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 308.518
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0645105219817013,
+        "cd_x1e3": 64.5105,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00685823",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007944,
+      "secs": 26.01,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          80.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 59091.261
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03516191533704853,
+        "cd_x1e3": 35.1619,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00689273",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.024444,
+      "secs": 52.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          46.0,
+          40.0,
+          11.0
+        ],
+        "solids": 1,
+        "volume_mm3": 10881.096
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03664891601982212,
+        "cd_x1e3": 36.6489,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00689964",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008128,
+      "secs": 21.66,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          17.32050807568877,
+          26.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2552.636
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.002840982554528863,
+        "cd_x1e3": 2.841,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00851553",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016084,
+      "secs": 37.7,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          125.0,
+          40.0,
+          130.0
+        ],
+        "solids": 1,
+        "volume_mm3": 139088.343
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.021964431171384267,
+        "cd_x1e3": 21.9644,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00852000",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014576,
+      "secs": 30.56,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          18.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11036.814
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0029235973456463137,
+        "cd_x1e3": 2.9236,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00853706",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.033902,
+      "secs": 65.55,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          51.9615,
+          18.0
+        ],
+        "solids": 1,
+        "volume_mm3": 25440.354
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01150336879030837,
+        "cd_x1e3": 11.5034,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00857821",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.0196,
+      "secs": 39.52,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          16.0,
+          13.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1560.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.030298643140434622,
+        "cd_x1e3": 30.2986,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00980412",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.046264,
+      "secs": 79.54,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          27.429803642850214,
+          56.49243637753618,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 3200.735
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.008232310262804748,
+        "cd_x1e3": 8.2323,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00980651",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.004062,
+      "secs": 14.13,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          25.98076211353316,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16215.236
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01186319156877511,
+        "cd_x1e3": 11.8632,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00982481",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008454,
+      "secs": 21.95,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          55.0
+        ],
+        "solids": 1,
+        "volume_mm3": 21205.75
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.05062632058133454,
+        "cd_x1e3": 50.6263,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00983173",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009688,
+      "secs": 23.95,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          15.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8691.15
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.05352610105233252,
+        "cd_x1e3": 53.5261,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00984033",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012256,
+      "secs": 26.67,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19246.018
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.001269516946804307,
+        "cd_x1e3": 1.2695,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00984234",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.013842,
+      "secs": 31.28,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          50.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 22272.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.002726699153002274,
+        "cd_x1e3": 2.7267,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00984488",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.027046,
+      "secs": 40.77,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          30.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 5570.796
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.011632029623940212,
+        "cd_x1e3": 11.632,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00984833",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02548,
+      "secs": 48.85,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          80.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 140000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0019624310358839015,
+        "cd_x1e3": 1.9624,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00985066",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009122,
+      "secs": 24.85,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          80.0
+        ],
+        "solids": 1,
+        "volume_mm3": 313600.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.037031390072785796,
+        "cd_x1e3": 37.0314,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00985482",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009062,
+      "secs": 23.64,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          50.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 27600.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.012301290955972762,
+        "cd_x1e3": 12.3013,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00985494",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009146,
+      "secs": 24.5,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          10.0,
+          5.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 210.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.024945063862111868,
+        "cd_x1e3": 24.9451,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00986712",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.024322,
+      "secs": 49.1,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 18689.332
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0009448553560717217,
+        "cd_x1e3": 0.9449,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00986814",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012118,
+      "secs": 28.33,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          105.0,
+          30.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15392.699
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0004403452745639772,
+        "cd_x1e3": 0.4403,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00995686",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01438,
+      "secs": 33.89,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16493.361
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0019783188270573676,
+        "cd_x1e3": 1.9783,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00995733",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009994,
+      "secs": 27.16,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          70.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8515.2
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01058366375521026,
+        "cd_x1e3": 10.5837,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00995759",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.024568,
+      "secs": 47.63,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 28465.708
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.027107861091195954,
+        "cd_x1e3": 27.1079,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00995843",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006064,
+      "secs": 19.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          45.0
+        ],
+        "solids": 1,
+        "volume_mm3": 42411.501
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0057428673242279505,
+        "cd_x1e3": 5.7429,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996001",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.023548,
+      "secs": 50.53,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          30.0,
+          60.0
+        ],
+        "solids": 1,
+        "volume_mm3": 83214.602
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.021344517677585082,
+        "cd_x1e3": 21.3445,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996329",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02264,
+      "secs": 43.29,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          30.0,
+          8.0
+        ],
+        "solids": 1,
+        "volume_mm3": 4000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.015157701605937417,
+        "cd_x1e3": 15.1577,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996368",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.022668,
+      "secs": 47.62,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          90.0,
+          55.98076211353316,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 46429.612
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009965555027271266,
+        "cd_x1e3": 9.9656,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996457",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016602,
+      "secs": 38.49,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          70.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 19820.207
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.010750553871494331,
+        "cd_x1e3": 10.7506,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996473",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.023728,
+      "secs": 41.53,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          30.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 11915.177
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0003872846049051933,
+        "cd_x1e3": 0.3873,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00996962",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.080294,
+      "secs": 137.58,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          90.0,
+          12.0
+        ],
+        "solids": 2,
+        "volume_mm3": 56160.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0051329379425653545,
+        "cd_x1e3": 5.1329,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997040",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.014854,
+      "secs": 32.92,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          20.0,
+          400.0
+        ],
+        "solids": 1,
+        "volume_mm3": 80400.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 2.759411209208186e-05,
+        "cd_x1e3": 0.0276,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997065",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.021364,
+      "secs": 47.48,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          48.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 8320.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0008280824573157526,
+        "cd_x1e3": 0.8281,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997068",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.005764,
+      "secs": 18.11,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          20.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 9000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0035695027443860034,
+        "cd_x1e3": 3.5695,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997071",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016822,
+      "secs": 36.63,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          80.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 39476.107
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004888436316119087,
+        "cd_x1e3": 4.8884,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997229",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012822,
+      "secs": 33.2,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          113.0,
+          36.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 23940.707
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0019930659184239767,
+        "cd_x1e3": 1.9931,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997300",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.008132,
+      "secs": 20.94,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          80.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 97782.071
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0007952481637268469,
+        "cd_x1e3": 0.7952,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997373",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.006274,
+      "secs": 19.88,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15246.018
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006035454730806813,
+        "cd_x1e3": 6.0355,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997428",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02734,
+      "secs": 59.5,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          65.0,
+          60.0,
+          116.0
+        ],
+        "solids": 1,
+        "volume_mm3": 69329.966
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.03513110183512542,
+        "cd_x1e3": 35.1311,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997536",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.017962,
+      "secs": 35.95,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          40.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 38951.774
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.015136891267247156,
+        "cd_x1e3": 15.1369,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997580",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.007476,
+      "secs": 20.51,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          20.0
+        ],
+        "solids": 1,
+        "volume_mm3": 105000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006920975224904161,
+        "cd_x1e3": 6.921,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997616",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.016146,
+      "secs": 38.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          70.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 21750.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0018334489924152551,
+        "cd_x1e3": 1.8334,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997677",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.01188,
+      "secs": 30.25,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          200.0,
+          100.0,
+          78.0
+        ],
+        "solids": 1,
+        "volume_mm3": 294400.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005737824195129103,
+        "cd_x1e3": 5.7378,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997681",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.02376,
+      "secs": 45.06,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 39713.865
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0012823681574905387,
+        "cd_x1e3": 1.2824,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997753",
+      "ok": false,
+      "error": "approach failed: The read operation timed out"
+    },
+    {
+      "task_id": "00997785",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.012574,
+      "secs": 32.58,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          51.96152422706632,
+          18.0
+        ],
+        "solids": 1,
+        "volume_mm3": 25686.686
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.013052845513419547,
+        "cd_x1e3": 13.0528,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997852",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.010064,
+      "secs": 23.17,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          30.0,
+          18.0
+        ],
+        "solids": 1,
+        "volume_mm3": 16800.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009409040593881727,
+        "cd_x1e3": 9.409,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00997878",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.038124,
+      "secs": 70.69,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14891.152
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0023469194014534094,
+        "cd_x1e3": 2.3469,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998012",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00523,
+      "secs": 17.07,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          60.0,
+          30.0
+        ],
+        "solids": 1,
+        "volume_mm3": 70500.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.005778113713207855,
+        "cd_x1e3": 5.7781,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998074",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.011314,
+      "secs": 30.94,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          24.0,
+          51.0,
+          4.0
+        ],
+        "solids": 1,
+        "volume_mm3": 2211.433
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0021924029797537256,
+        "cd_x1e3": 2.1924,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998088",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.079624,
+      "secs": 148.27,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          40.0,
+          5.0
+        ],
+        "solids": 3,
+        "volume_mm3": 18650.008
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0013090675565547824,
+        "cd_x1e3": 1.3091,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998283",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.021866,
+      "secs": 41.35,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          20.0,
+          10.0,
+          100.0
+        ],
+        "solids": 1,
+        "volume_mm3": 15000.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.012630079031552902,
+        "cd_x1e3": 12.6301,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998300",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.019776,
+      "secs": 43.5,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          40.0,
+          100.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 14400.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.004744827274285509,
+        "cd_x1e3": 4.7448,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998356",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03713,
+      "secs": 74.32,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          72.768,
+          58.0,
+          12.0
+        ],
+        "solids": 1,
+        "volume_mm3": 31575.246
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.024426442023648444,
+        "cd_x1e3": 24.4264,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998398",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.00855,
+      "secs": 22.22,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          3.2,
+          3.0,
+          5.8
+        ],
+        "solids": 1,
+        "volume_mm3": 36.134
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.009327295544017006,
+        "cd_x1e3": 9.3273,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998698",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.045038,
+      "secs": 91.47,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          200.00000000000003,
+          120.00000000000001,
+          98.0
+        ],
+        "solids": 1,
+        "volume_mm3": 937045.949
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.029152526229502346,
+        "cd_x1e3": 29.1525,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998714",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.048888,
+      "secs": 103.91,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          34.64099394323448,
+          10.0
+        ],
+        "solids": 1,
+        "volume_mm3": 13494.054
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01635267436852712,
+        "cd_x1e3": 16.3527,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998749",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.017374,
+      "secs": 43.22,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          80.0,
+          40.0,
+          35.0
+        ],
+        "solids": 1,
+        "volume_mm3": 42990.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.01394442550806637,
+        "cd_x1e3": 13.9444,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00998843",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009272,
+      "secs": 26.44,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          100.0,
+          60.0,
+          40.0
+        ],
+        "solids": 1,
+        "volume_mm3": 171957.523
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.0027876746569097995,
+        "cd_x1e3": 2.7877,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00999126",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.009696,
+      "secs": 26.91,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          30.0,
+          10.0,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 1340.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.006573513584911379,
+        "cd_x1e3": 6.5735,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00999141",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.015196,
+      "secs": 31.8,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          60.0,
+          27.47477,
+          5.0
+        ],
+        "solids": 1,
+        "volume_mm3": 6868.692
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.00518938906449116,
+        "cd_x1e3": 5.1894,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    },
+    {
+      "task_id": "00999374",
+      "ok": true,
+      "detail": "exec ok (CD is the metric; see metrics)",
+      "model": "mistral-large-4+compiler(repair<=2)",
+      "cost_usd": 0.03288,
+      "secs": 69.37,
+      "exec_ok": true,
+      "exec_error": "",
+      "report": {
+        "dims": [
+          18.0,
+          10.0,
+          6.0
+        ],
+        "solids": 1,
+        "volume_mm3": 561.0
+      },
+      "partition": "abstract",
+      "metrics": {
+        "cd": 0.020094160145684152,
+        "cd_x1e3": 20.0942,
+        "cd_ok": true,
+        "cd_error": ""
+      }
+    }
+  ]
+}
